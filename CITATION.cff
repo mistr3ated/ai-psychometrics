@@ -6,7 +6,7 @@ authors:
   - family-names: Guenole
     given-names: Nigel
 url: "https://psychometrics.ai"
-repository-code: "https://github.com/mistr3ated/AI-Psychometrics-Nigel"
+repository-code: "https://github.com/mistr3ated/ai-psychometrics"
 license: MIT
 preferred-citation:
   type: book
