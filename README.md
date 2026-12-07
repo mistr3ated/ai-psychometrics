@@ -43,7 +43,9 @@ The folders follow the six parts of the book. Each one links to the chapter it b
 | Code | What it does | Chapter |
 |---|---|---|
 | [`semantic-validity`](part4-hybrid-analyses/semantic-validity) | Moral foundations compared with personality, HDS and career anchors using embeddings | [Semantic validity](https://psychometrics.ai/semantic-validity) |
+| [`semantic-item-alignment`](part4-hybrid-analyses/semantic-item-alignment) | Similarity of each moral foundations item to every foundation, with density plots and a correlation heatmap | [Semantic item alignment](https://psychometrics.ai/semantic-item-alignment) |
 | [`pseudo-factor`](part4-hybrid-analyses/pseudo-factor) | Interactive sunburst plot of the moral foundations pseudo factor loadings | [Pseudo factor analysis](https://psychometrics.ai/pseudo-factor) |
+| [`pseudo-alpha-omega`](part4-hybrid-analyses/pseudo-alpha-omega) | Alpha, omega and omega hierarchical computed from an embedding similarity matrix and compared with human data | [Pseudo alpha and omega](https://psychometrics.ai/toc/pseudo-alpha-omega) |
 | [`pseudo-invariance`](part4-hybrid-analyses/pseudo-invariance) | Configural, metric and scalar invariance checked from embeddings before any data are collected | [Pseudo invariance](https://psychometrics.ai/toc/llms-and-psychometric-bias) |
 | [`frozen-embedding-scoring`](part4-hybrid-analyses/frozen-embedding-scoring) | Seven scoring heads on frozen sentence embeddings, compared on ASAP-SAS question 10 | [Frozen embedding scoring](https://psychometrics.ai/frozen-embedding-automated-scoring) |
 
@@ -60,6 +62,8 @@ The folders follow the six parts of the book. Each one links to the chapter it b
 | Code | What it does | Chapter |
 |---|---|---|
 | [`negative-control`](part6-advanced-topics/negative-control) | Pseudo factor recovery as semantic signal is replaced step by step with noise | [Negative control](https://psychometrics.ai/negative-control) |
+| [`encoder-mtmm`](part6-advanced-topics/encoder-mtmm) | Correlated traits, correlated methods CFA on G50 item embeddings from two encoders | [Encoder pseudo-MTMM](https://psychometrics.ai/encoder-mtmm) |
+| [`irt-review`](part6-advanced-topics/irt-review) | Coded papers, venue analysis and model-type chart for the review of IRT in machine learning | [IRT in machine learning](https://psychometrics.ai/irt-in-machine-learning-systematic-review) |
 
 ## Papers
 
