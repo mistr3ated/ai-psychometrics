@@ -1,0 +1,8 @@
+Model Fit (7-factor bifactor EFA; pseudo chi-sq indices not interpretable — arbitrary n.obs)
+"Source","chisq","df","pvalue","cfi","tli","rmsea","srmr"
+"Pseudo",326.905827029906,896,1,1,-30.9850556567461,0,0.0422561628819676
+"Real",1677.80445192099,896,0,0.919721484293293,0.890244216807236,0.0396504913235174,0.0285613289892851
+
+Omega Hierarchical
+"Pseudo_Omega_h","Real_Omega_h"
+0.938104952356083,0.881059467860377
