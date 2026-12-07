@@ -21,9 +21,10 @@ from matplotlib.colors import LinearSegmentedColormap
 
 INK, INK_2, INK_3 = "#0b0b0b", "#52514e", "#8a8984"
 GRID, SURFACE = "#e6e5e1", "#ffffff"
-BLUE, ORANGE = "#2a78d6", "#eb6834"
-RAMP = ["#86b6ef", "#6da7ec", "#5598e7", "#3987e5", "#2a78d6", "#256abf", "#1c5cab", "#184f95", "#104281", "#0d366b"]
-HEAT = LinearSegmentedColormap.from_list("seedling", ["#ffffff", "#cde2fb", "#86b6ef", "#2a78d6", "#104281", "#0d366b"])
+# Book palette (psychometrics.ai figures): peach for decoders, coral for comparison lines
+BLUE, ORANGE = "#E58A35", "#DE5A52"   # names kept: BLUE = main series, ORANGE = validation
+RAMP = ["#FBD9B4", "#F8C18C", "#F2AE6E", "#EC9C53", "#E58A35", "#D17A2B", "#BA6A24", "#A05A1E", "#874B19", "#6E3D15"]
+HEAT = LinearSegmentedColormap.from_list("seedling", ["#ffffff", "#FEF0E1", "#F8C18C", "#E58A35", "#A05A1E", "#6E3D15"])
 
 plt.rcParams.update({
     "font.family": "sans-serif", "font.sans-serif": ["Helvetica Neue", "Arial", "DejaVu Sans"],
