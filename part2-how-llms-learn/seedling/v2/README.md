@@ -2,6 +2,18 @@
 
 A small GPT-style language model (12 layers, 12 heads, 768-dimensional embeddings, about 124M parameters) written from the ground up in PyTorch and trained on OpenWebText. It accompanies the chapter *Building an LLM from scratch* on [psychometrics.ai](https://psychometrics.ai/llm-training).
 
+## Results
+
+| | |
+|---|---|
+| Parameters | 124.5M (85.1M excluding embeddings) |
+| Training tokens | 2B (7,629 steps of 262,144 tokens) |
+| Best validation loss | 3.36 (perplexity 28.7) |
+| Hardware and time | 1× NVIDIA A100 80GB, 2.94 h |
+| Training cost | US$6.48 |
+
+The full summary, with samples from each stage of training, is in `figures/summary.md`.
+
 | File | What it does | Book chapter |
 |---|---|---|
 | `config.py` | All settings: model size, batch size, learning rate, token budget | |
@@ -12,6 +24,19 @@ A small GPT-style language model (12 layers, 12 heads, 768-dimensional embedding
 | `generation.py` | Generates text from a trained model | |
 | `plots.py` | Draws the figures of the training run | |
 | `cloud_run.sh` | Runs everything on a rented GPU | |
+
+## Files from the training run
+
+| Path | Contents |
+|---|---|
+| `data/tokenizer/` | The trained tokenizer (`vocab.json`, `merges.txt`), needed to use the model |
+| `run/run.json` | Settings of the run |
+| `run/metrics.jsonl` | Training loss, learning rate and gradient norm at every step |
+| `run/evals.jsonl` | Validation loss every 250 steps, loss by position and text samples |
+| `run/attention/` | Attention weights for one sentence every 250 steps (used for the attention figure) |
+| `figures/` | Figures of the run and `summary.md` |
+
+`python plots.py` redraws the figures from these files (the prompt tree also needs the saved models). The training data is not included; `tokenization.py` downloads it and, finding the tokenizer already in `data/tokenizer/`, reuses it.
 
 ## Run it
 

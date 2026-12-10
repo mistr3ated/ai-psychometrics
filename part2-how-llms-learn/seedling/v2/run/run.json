@@ -1,0 +1,45 @@
+{
+  "model_config": {
+    "vocab_size": 50304,
+    "seq_len": 1024,
+    "n_layer": 12,
+    "n_head": 12,
+    "n_embd": 768,
+    "dropout": 0.0
+  },
+  "train_config": {
+    "out_dir": "run",
+    "micro_batch": 16,
+    "grad_accum": 16,
+    "max_tokens": 2000000000.0,
+    "lr": 0.0006,
+    "min_lr": 6e-05,
+    "warmup_steps": 200,
+    "weight_decay": 0.1,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "grad_clip": 1.0,
+    "eval_every": 250,
+    "eval_batches": 50,
+    "seed": 1974,
+    "compile": true,
+    "gpu_cost_per_hour": 2.2,
+    "keep_at_tokens": [
+      10000000.0,
+      30000000.0,
+      100000000.0,
+      300000000.0,
+      1000000000.0
+    ]
+  },
+  "max_steps": 7629,
+  "tokens_per_step": 262144,
+  "params": 124475904,
+  "non_embedding_params": 85056000,
+  "train_tokens_available": 2381370945,
+  "val_tokens": 11978859,
+  "device": "NVIDIA A100-SXM4-80GB",
+  "vocab": 50000
+}
