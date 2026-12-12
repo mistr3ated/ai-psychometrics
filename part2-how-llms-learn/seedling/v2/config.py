@@ -22,6 +22,7 @@ class DataConfig:
     tokenizer_vocab: int = 50_000
     tokenizer_gb: float = 3.0        # the tokenizer is trained on the first 3 GB (keeps memory use modest)
     val_every_n_docs: int = 200      # every 200th document (0.5%) is held out for validation
+    mix_tokens: float = 40e9         # fineweb-mix: training tokens to prepare (enough for sizes up to about 1.5B)
 
 
 @dataclass
@@ -44,7 +45,7 @@ class TrainConfig:
     gpu_cost_per_hour: float = 0.0   # for the cost figure; set to the rental price
     # Models kept at these token counts (plus the untrained model and the final one) for the
     # psychometric analysis of how structure develops during training
-    keep_at_tokens: tuple = (1e7, 3e7, 1e8, 3e8, 1e9)
+    keep_at_tokens: tuple = (1e7, 3e7, 1e8, 3e8, 1e9, 3e9, 1e10)
 
     @property
     def tokens_per_step(self):
@@ -53,3 +54,18 @@ class TrainConfig:
     @property
     def max_steps(self):
         return max(1, int(self.max_tokens // self.tokens_per_step))
+
+
+# Model sizes for python training.py --size <name>.
+# Shapes and peak learning rates follow GPT-3 Small, Medium, Large and XL (Brown et al., 2020, Table 2.1).
+# Token budgets are about 20 tokens per parameter (Hoffmann et al., 2022), except 124M, which trains on
+# 20B tokens (well past 20 per parameter, because small models keep improving). Every size uses the same 262,144-token batches in the same order, so a smaller
+# model's training text is the start of a larger model's.
+# micro_batch only splits each batch to fit in GPU memory; it does not change what is trained on.
+SIZES = {
+    "124M": dict(n_layer=12, n_head=12, n_embd=768,  lr=6.0e-4, tokens=20e9, micro_batch=16),
+    "350M": dict(n_layer=24, n_head=16, n_embd=1024, lr=3.0e-4, tokens=7e9,  micro_batch=16),
+    "760M": dict(n_layer=24, n_head=16, n_embd=1536, lr=2.5e-4, tokens=15e9, micro_batch=8),
+    # Table 2.1 lists 24 heads of 128 for XL, which does not divide 2,048; 16 heads of 128 are used here
+    "1.3B": dict(n_layer=24, n_head=16, n_embd=2048, lr=2.0e-4, tokens=26e9, micro_batch=4),
+}

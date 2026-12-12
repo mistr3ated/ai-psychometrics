@@ -84,7 +84,8 @@ def fig_loss(m, ev, info, out, compare=None):
     ax.plot(t, smooth(y), color=BLUE, lw=2, label="Training (smoothed)")
     vt = np.array([e["tokens"] for e in ev]) / div
     vy = np.array([e["val_loss"] for e in ev])
-    ax.plot(vt, vy, color=ORANGE, lw=2, marker="o", ms=5, mec=SURFACE, mew=1.5, label="Validation")
+    ax.plot(vt, vy, color=ORANGE, lw=2, marker="o", ms=5, mec=SURFACE, mew=1.5, label="Validation",
+            markevery=max(1, len(vt) // 30))   # about 30 markers, so the training line shows through
     chance = math.log(info["vocab"])
     ax.axhline(chance, color=INK_3, lw=1, ls="--")
     ax.text(t[-1], chance, f"Random guessing: ln {info['vocab']:,} = {chance:.2f}", color=INK_2,

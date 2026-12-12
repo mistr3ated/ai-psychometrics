@@ -11,10 +11,17 @@
 #   kept/            the model at fixed token counts during training (step_000039_10M_tokens.pt etc.)
 #
 #     python training.py                     # full run with the settings in config.py
+#     python training.py --size 350M         # another size from SIZES in config.py, written to runs/350M/
 #     python training.py --resume            # continue after an interruption
+#
+# The order of the training text depends only on the seed and on train.bin. Every size trained on the
+# same train.bin therefore sees the same tokens in the same order: the 124M model's 2B tokens are the
+# first 2B tokens of the 350M run, whose 7B tokens are the first 7B of the 760M run. run.json records a
+# fingerprint of train.bin so this can be checked.
 
 import argparse
 import dataclasses
+import hashlib
 import json
 import math
 import os
@@ -23,7 +30,7 @@ import time
 import numpy as np
 import torch
 
-from config import DataConfig, ModelConfig, TrainConfig
+from config import SIZES, DataConfig, ModelConfig, TrainConfig
 from forward_pass import Seedling
 from generation import PROMPTS, generate
 from optimization import learning_rate, make_optimizer
@@ -71,6 +78,17 @@ class Blocks:
     def load_state(self, s):
         self.epoch, self.pos = s["epoch"], s["pos"]
         self._shuffle()
+
+
+def fingerprint(path, chunk=1 << 24):
+    """Size plus a hash of the first and last 16 MB of a token file (hashing all of it takes minutes)."""
+    h = hashlib.md5()
+    size = os.path.getsize(path)
+    with open(path, "rb") as f:
+        h.update(f.read(chunk))
+        f.seek(max(0, size - chunk))
+        h.update(f.read(chunk))
+    return f"{size}:{h.hexdigest()}"
 
 
 def pick_device(name=None):
@@ -129,11 +147,11 @@ def save_attention(model, tok, device, path):
 
 def main():
     p = argparse.ArgumentParser()
+    p.add_argument("--size", choices=list(SIZES), help="model size from SIZES in config.py (default: ModelConfig)")
     p.add_argument("--data-dir", default=DataConfig.data_dir)
-    p.add_argument("--out-dir", default=TrainConfig.out_dir)
-    p.add_argument("--tokens", type=float, default=TrainConfig.max_tokens, help="total training tokens")
-    p.add_argument("--micro-batch", type=int, default=TrainConfig.micro_batch)
-    p.add_argument("--grad-accum", type=int, default=TrainConfig.grad_accum)
+    p.add_argument("--out-dir", help="default: run/, or runs/<size>/ with --size")
+    p.add_argument("--tokens", type=float, help="total training tokens (default: the size's budget)")
+    p.add_argument("--micro-batch", type=int, help="sequences per forward pass (memory only)")
     p.add_argument("--warmup", type=int, default=TrainConfig.warmup_steps)
     p.add_argument("--eval-every", type=int, default=TrainConfig.eval_every)
     p.add_argument("--eval-batches", type=int, default=TrainConfig.eval_batches)
@@ -145,12 +163,24 @@ def main():
     p.add_argument("--resume", action="store_true")
     args = p.parse_args()
 
-    mcfg = ModelConfig()
-    tcfg = TrainConfig(out_dir=args.out_dir, micro_batch=args.micro_batch, grad_accum=args.grad_accum,
-                       max_tokens=args.tokens, warmup_steps=args.warmup, eval_every=args.eval_every,
+    size = SIZES[args.size] if args.size else {}
+    mcfg = ModelConfig(**{k: size[k] for k in ("n_layer", "n_head", "n_embd") if k in size})
+    lr = size.get("lr", TrainConfig.lr)
+    micro_batch = args.micro_batch or size.get("micro_batch", TrainConfig.micro_batch)
+    batch_seqs = TrainConfig.micro_batch * TrainConfig.grad_accum    # 256 sequences per step for every size
+    assert batch_seqs % micro_batch == 0, f"micro-batch must divide {batch_seqs}"
+    # Besides --keep, each model is kept at the budgets of the smaller sizes, to compare sizes on the same tokens
+    keep = {float(t) for t in args.keep.split(",") if t}
+    tps = batch_seqs * ModelConfig.seq_len
+    keep |= {s["tokens"] // tps * tps for s in SIZES.values()   # the exact step where each smaller size stops
+             if s["tokens"] < (args.tokens or size.get("tokens", TrainConfig.max_tokens))}
+    tcfg = TrainConfig(out_dir=args.out_dir or (os.path.join("runs", args.size) if args.size else TrainConfig.out_dir),
+                       micro_batch=micro_batch, grad_accum=batch_seqs // micro_batch,
+                       max_tokens=args.tokens or size.get("tokens", TrainConfig.max_tokens),
+                       lr=lr, min_lr=lr / 10, warmup_steps=args.warmup, eval_every=args.eval_every,
                        eval_batches=args.eval_batches, gpu_cost_per_hour=args.gpu_cost,
                        compile=not args.no_compile,
-                       keep_at_tokens=tuple(float(t) for t in args.keep.split(",") if t))
+                       keep_at_tokens=tuple(sorted(keep)))
     torch.manual_seed(tcfg.seed)
     np.random.seed(tcfg.seed)
     device = pick_device(args.device)
@@ -183,7 +213,7 @@ def main():
         optimizer.load_state_dict(ckpt["optimizer"])
         scaler.load_state_dict(ckpt["scaler"])
         train.load_state(ckpt["loader"])
-        torch.set_rng_state(ckpt["rng"])
+        torch.set_rng_state(ckpt["rng"].cpu())   # loaded onto the GPU with the rest; the RNG state lives on the CPU
         step, best_val, elapsed_before = ckpt["step"], ckpt["best_val"], ckpt["elapsed"]
         for name in ("metrics.jsonl", "evals.jsonl"):   # drop lines logged after the checkpoint
             path = os.path.join(tcfg.out_dir, name)
@@ -196,6 +226,7 @@ def main():
                 "max_steps": tcfg.max_steps, "tokens_per_step": tcfg.tokens_per_step,
                 "params": total_params, "non_embedding_params": non_embedding,
                 "train_tokens_available": int(len(train.data)), "val_tokens": int(len(val.data)),
+                "train_bin": fingerprint(os.path.join(args.data_dir, "train.bin")),
                 "device": torch.cuda.get_device_name() if device.type == "cuda" else device.type,
                 "vocab": tok.get_vocab_size()}
     json.dump(run_info, open(os.path.join(tcfg.out_dir, "run.json"), "w"), indent=2)
