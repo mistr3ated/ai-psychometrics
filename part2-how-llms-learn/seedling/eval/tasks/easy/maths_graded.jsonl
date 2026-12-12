@@ -1,0 +1,60 @@
+{"level": 1, "level_name": "count_on", "question": "1, 2, 3,", "answer": "4", "choices": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "gold": 4}
+{"level": 1, "level_name": "count_on", "question": "27, 28, 29,", "answer": "30", "choices": ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37"], "gold": 2}
+{"level": 1, "level_name": "count_on", "question": "16, 17, 18,", "answer": "19", "choices": ["17", "18", "19", "20", "21", "22", "23", "24", "25", "26"], "gold": 2}
+{"level": 1, "level_name": "count_on", "question": "4, 5, 6,", "answer": "7", "choices": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "gold": 7}
+{"level": 1, "level_name": "count_on", "question": "11, 12, 13,", "answer": "14", "choices": ["11", "12", "13", "14", "15", "16", "17", "18", "19", "20"], "gold": 3}
+{"level": 2, "level_name": "add_1", "question": "20 + 1 =", "answer": "21", "choices": ["19", "20", "21", "22", "23", "24", "25", "26", "27", "28"], "gold": 2}
+{"level": 2, "level_name": "add_1", "question": "8 + 1 =", "answer": "9", "choices": ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16"], "gold": 2}
+{"level": 2, "level_name": "add_1", "question": "24 + 1 =", "answer": "25", "choices": ["16", "17", "18", "19", "20", "21", "22", "23", "24", "25"], "gold": 9}
+{"level": 2, "level_name": "add_1", "question": "6 + 1 =", "answer": "7", "choices": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], "gold": 6}
+{"level": 2, "level_name": "add_1", "question": "18 + 1 =", "answer": "19", "choices": ["13", "14", "15", "16", "17", "18", "19", "20", "21", "22"], "gold": 6}
+{"level": 3, "level_name": "doubles", "question": "7 + 7 =", "answer": "14", "choices": ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16"], "gold": 7}
+{"level": 3, "level_name": "doubles", "question": "4 + 4 =", "answer": "8", "choices": ["5", "6", "7", "8", "9", "10", "11", "12", "13", "14"], "gold": 3}
+{"level": 3, "level_name": "doubles", "question": "3 + 3 =", "answer": "6", "choices": ["3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], "gold": 3}
+{"level": 3, "level_name": "doubles", "question": "8 + 8 =", "answer": "16", "choices": ["16", "17", "18", "19", "20", "21", "22", "23", "24", "25"], "gold": 0}
+{"level": 3, "level_name": "doubles", "question": "2 + 2 =", "answer": "4", "choices": ["2", "3", "4", "5", "6", "7", "8", "9", "10", "11"], "gold": 2}
+{"level": 4, "level_name": "times_10", "question": "10 x 4 =", "answer": "40", "choices": ["35", "36", "37", "38", "39", "40", "41", "42", "43", "44"], "gold": 5}
+{"level": 4, "level_name": "times_10", "question": "10 x 8 =", "answer": "80", "choices": ["79", "80", "81", "82", "83", "84", "85", "86", "87", "88"], "gold": 1}
+{"level": 4, "level_name": "times_10", "question": "10 x 3 =", "answer": "30", "choices": ["25", "26", "27", "28", "29", "30", "31", "32", "33", "34"], "gold": 5}
+{"level": 4, "level_name": "times_10", "question": "10 x 5 =", "answer": "50", "choices": ["48", "49", "50", "51", "52", "53", "54", "55", "56", "57"], "gold": 2}
+{"level": 4, "level_name": "times_10", "question": "10 x 9 =", "answer": "90", "choices": ["85", "86", "87", "88", "89", "90", "91", "92", "93", "94"], "gold": 5}
+{"level": 5, "level_name": "times_2", "question": "2 x 2 =", "answer": "4", "choices": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], "gold": 3}
+{"level": 5, "level_name": "times_2", "question": "2 x 4 =", "answer": "8", "choices": ["3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], "gold": 5}
+{"level": 5, "level_name": "times_2", "question": "2 x 7 =", "answer": "14", "choices": ["8", "9", "10", "11", "12", "13", "14", "15", "16", "17"], "gold": 6}
+{"level": 5, "level_name": "times_2", "question": "2 x 5 =", "answer": "10", "choices": ["3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], "gold": 7}
+{"level": 5, "level_name": "times_2", "question": "2 x 10 =", "answer": "20", "choices": ["13", "14", "15", "16", "17", "18", "19", "20", "21", "22"], "gold": 7}
+{"level": 6, "level_name": "add_single", "question": "6 + 8 =", "answer": "14", "choices": ["12", "13", "14", "15", "16", "17", "18", "19", "20", "21"], "gold": 2}
+{"level": 6, "level_name": "add_single", "question": "6 + 5 =", "answer": "11", "choices": ["4", "5", "6", "7", "8", "9", "10", "11", "12", "13"], "gold": 7}
+{"level": 6, "level_name": "add_single", "question": "7 + 6 =", "answer": "13", "choices": ["10", "11", "12", "13", "14", "15", "16", "17", "18", "19"], "gold": 3}
+{"level": 6, "level_name": "add_single", "question": "3 + 5 =", "answer": "8", "choices": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "gold": 8}
+{"level": 6, "level_name": "add_single", "question": "6 + 6 =", "answer": "12", "choices": ["12", "13", "14", "15", "16", "17", "18", "19", "20", "21"], "gold": 0}
+{"level": 7, "level_name": "subtract_single", "question": "14 - 8 =", "answer": "6", "choices": ["3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], "gold": 3}
+{"level": 7, "level_name": "subtract_single", "question": "9 - 4 =", "answer": "5", "choices": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "gold": 5}
+{"level": 7, "level_name": "subtract_single", "question": "7 - 3 =", "answer": "4", "choices": ["4", "5", "6", "7", "8", "9", "10", "11", "12", "13"], "gold": 0}
+{"level": 7, "level_name": "subtract_single", "question": "17 - 9 =", "answer": "8", "choices": ["8", "9", "10", "11", "12", "13", "14", "15", "16", "17"], "gold": 0}
+{"level": 7, "level_name": "subtract_single", "question": "13 - 6 =", "answer": "7", "choices": ["3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], "gold": 4}
+{"level": 8, "level_name": "times_5", "question": "5 x 2 =", "answer": "10", "choices": ["3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], "gold": 7}
+{"level": 8, "level_name": "times_5", "question": "5 x 5 =", "answer": "25", "choices": ["25", "26", "27", "28", "29", "30", "31", "32", "33", "34"], "gold": 0}
+{"level": 8, "level_name": "times_5", "question": "5 x 10 =", "answer": "50", "choices": ["43", "44", "45", "46", "47", "48", "49", "50", "51", "52"], "gold": 7}
+{"level": 8, "level_name": "times_5", "question": "5 x 11 =", "answer": "55", "choices": ["49", "50", "51", "52", "53", "54", "55", "56", "57", "58"], "gold": 6}
+{"level": 8, "level_name": "times_5", "question": "5 x 8 =", "answer": "40", "choices": ["38", "39", "40", "41", "42", "43", "44", "45", "46", "47"], "gold": 2}
+{"level": 9, "level_name": "add_2digit", "question": "21 + 31 =", "answer": "52", "choices": ["47", "48", "49", "50", "51", "52", "53", "54", "55", "56"], "gold": 5}
+{"level": 9, "level_name": "add_2digit", "question": "42 + 12 =", "answer": "54", "choices": ["50", "51", "52", "53", "54", "55", "56", "57", "58", "59"], "gold": 4}
+{"level": 9, "level_name": "add_2digit", "question": "41 + 31 =", "answer": "72", "choices": ["69", "70", "71", "72", "73", "74", "75", "76", "77", "78"], "gold": 3}
+{"level": 9, "level_name": "add_2digit", "question": "23 + 20 =", "answer": "43", "choices": ["34", "35", "36", "37", "38", "39", "40", "41", "42", "43"], "gold": 9}
+{"level": 9, "level_name": "add_2digit", "question": "23 + 30 =", "answer": "53", "choices": ["51", "52", "53", "54", "55", "56", "57", "58", "59", "60"], "gold": 2}
+{"level": 10, "level_name": "add_2digit_carry", "question": "19 + 23 =", "answer": "42", "choices": ["36", "37", "38", "39", "40", "41", "42", "43", "44", "45"], "gold": 6}
+{"level": 10, "level_name": "add_2digit_carry", "question": "17 + 38 =", "answer": "55", "choices": ["47", "48", "49", "50", "51", "52", "53", "54", "55", "56"], "gold": 8}
+{"level": 10, "level_name": "add_2digit_carry", "question": "38 + 32 =", "answer": "70", "choices": ["61", "62", "63", "64", "65", "66", "67", "68", "69", "70"], "gold": 9}
+{"level": 10, "level_name": "add_2digit_carry", "question": "49 + 36 =", "answer": "85", "choices": ["76", "77", "78", "79", "80", "81", "82", "83", "84", "85"], "gold": 9}
+{"level": 10, "level_name": "add_2digit_carry", "question": "39 + 21 =", "answer": "60", "choices": ["57", "58", "59", "60", "61", "62", "63", "64", "65", "66"], "gold": 3}
+{"level": 11, "level_name": "times_9", "question": "9 x 10 =", "answer": "90", "choices": ["90", "91", "92", "93", "94", "95", "96", "97", "98", "99"], "gold": 0}
+{"level": 11, "level_name": "times_9", "question": "9 x 11 =", "answer": "99", "choices": ["96", "97", "98", "99", "100", "101", "102", "103", "104", "105"], "gold": 3}
+{"level": 11, "level_name": "times_9", "question": "9 x 4 =", "answer": "36", "choices": ["31", "32", "33", "34", "35", "36", "37", "38", "39", "40"], "gold": 5}
+{"level": 11, "level_name": "times_9", "question": "9 x 3 =", "answer": "27", "choices": ["23", "24", "25", "26", "27", "28", "29", "30", "31", "32"], "gold": 4}
+{"level": 11, "level_name": "times_9", "question": "9 x 12 =", "answer": "108", "choices": ["105", "106", "107", "108", "109", "110", "111", "112", "113", "114"], "gold": 3}
+{"level": 12, "level_name": "times_2digit", "question": "19 x 5 =", "answer": "95", "choices": ["90", "91", "92", "93", "94", "95", "96", "97", "98", "99"], "gold": 5}
+{"level": 12, "level_name": "times_2digit", "question": "25 x 4 =", "answer": "100", "choices": ["93", "94", "95", "96", "97", "98", "99", "100", "101", "102"], "gold": 7}
+{"level": 12, "level_name": "times_2digit", "question": "21 x 7 =", "answer": "147", "choices": ["141", "142", "143", "144", "145", "146", "147", "148", "149", "150"], "gold": 6}
+{"level": 12, "level_name": "times_2digit", "question": "12 x 4 =", "answer": "48", "choices": ["41", "42", "43", "44", "45", "46", "47", "48", "49", "50"], "gold": 7}
+{"level": 12, "level_name": "times_2digit", "question": "18 x 8 =", "answer": "144", "choices": ["143", "144", "145", "146", "147", "148", "149", "150", "151", "152"], "gold": 1}

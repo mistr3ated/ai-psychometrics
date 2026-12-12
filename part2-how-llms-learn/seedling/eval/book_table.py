@@ -1,0 +1,52 @@
+"""Seedling v2 against six comparison models on every test, in the book's chart style."""
+import sys
+from pathlib import Path
+import matplotlib.pyplot as plt
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+for up in HERE.parents:   # chart_style.py: psychometrics-ai/charts/ here, the repository root on GitHub
+    for d in (up, up / "charts"):
+        if (d / "chart_style.py").exists() and str(d) not in sys.path:
+            sys.path.insert(0, str(d))
+import chart_style as cs
+from summarise import MODELS, TESTS, scores
+
+DROP = {"9 times table"}   # left out of the book table
+models = ["Guessing", "Seedling\nv2\n124M", "GPT-2\nsmall\n124M", "SmolLM2\n\n135M", "Pythia\n\n160M",
+          "GPT-2\nmedium\n355M", "SmolLM2\n\n360M", "Pythia\n\n410M"]
+s_ = scores()
+tests = [(name, g, [round(100 * s_[p][name]) for p, _ in MODELS]) for name, g, kind, *_ in TESTS
+         if kind != "wiki" and name not in DROP]
+wiki = [s_[p]["WikiText-2 bits per byte"] for p, _ in MODELS]
+
+rows = [["WikiText-2 bits per byte\n(lower is better)", "–"] + [cs.nz(v, 3) for v in wiki]]
+rows += [[name, g] + [f"{v}%" for v in vals] for name, g, vals in tests]
+
+fig, ax = plt.subplots(figsize=(cs.WIDTH * 1.3, 6.0)); ax.axis("off")
+t = ax.table(cellText=rows, colLabels=["Test"] + models, loc="center", cellLoc="center",
+             colWidths=[.25] + [.1] * 8)
+t.auto_set_font_size(False); t.set_fontsize(9.5); t.scale(1, 1.75)
+for (r, c), cell in t.get_celld().items():
+    cell.set_edgecolor("white"); cell.set_linewidth(1.2); cell.get_text().set_color(cs.INK)
+    if c == 0:
+        cell.get_text().set_ha("left"); cell._loc = "left"
+    if r == 0:
+        cell.set_facecolor(cs.YELLOW["strong"] if c == 2 else "white")
+        cell.get_text().set_fontweight("bold"); cell.set_height(cell.get_height() * 2.4)
+        if c != 2:
+            cell.visible_edges = "B"; cell.set_edgecolor(cs.INK)
+        continue
+    if r == 1:
+        cell.set_height(cell.get_height() * 1.5)
+    if c == 1:
+        cell.get_text().set_color(cs.GREY); cell.get_text().set_style("italic")
+    cell.set_facecolor(cs.YELLOW["fill"] if c == 2 else ("#F7F7F7" if r % 2 else "white"))
+    if c == 2:
+        cell.get_text().set_fontweight("bold")
+ax.set_title("Seedling v2 and six open models (124M–410M parameters)", pad=34)
+ax.text(0, 1.0, "Seedling v2: 124M parameters, 20B tokens of FineWeb and FineWeb-Edu (50/50). "
+        "Maths, sequence and prime tests 3-shot; others 0-shot.\n"
+        "First 500 items of LAMBADA, HellaSwag (ActivityNet only), PIQA and ARC-Easy; 50 pairs per BLiMP subtest. "
+        "– = no defined guessing rate.", transform=ax.transAxes, fontsize=9.5, color=cs.GREY, va="bottom")
+cs.save(fig, HERE / "figures" / "seedling_v2_model_comparison")

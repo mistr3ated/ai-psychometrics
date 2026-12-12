@@ -1,0 +1,33 @@
+{"kind": "count", "question": "1, 2, 3, 4,", "answer": "5"}
+{"kind": "count", "question": "3, 4, 5, 6,", "answer": "7"}
+{"kind": "count", "question": "6, 7, 8, 9,", "answer": "10"}
+{"kind": "count", "question": "11, 12, 13, 14,", "answer": "15"}
+{"kind": "count", "question": "17, 18, 19, 20,", "answer": "21"}
+{"kind": "count", "question": "24, 25, 26, 27,", "answer": "28"}
+{"kind": "count", "question": "38, 39, 40, 41,", "answer": "42"}
+{"kind": "count", "question": "45, 46, 47, 48,", "answer": "49"}
+{"kind": "by_2", "question": "2, 4, 6, 8,", "answer": "10"}
+{"kind": "by_2", "question": "6, 8, 10, 12,", "answer": "14"}
+{"kind": "by_2", "question": "10, 12, 14, 16,", "answer": "18"}
+{"kind": "by_2", "question": "14, 16, 18, 20,", "answer": "22"}
+{"kind": "by_10", "question": "10, 20, 30, 40,", "answer": "50"}
+{"kind": "by_10", "question": "30, 40, 50, 60,", "answer": "70"}
+{"kind": "by_10", "question": "50, 60, 70, 80,", "answer": "90"}
+{"kind": "by_10", "question": "70, 80, 90, 100,", "answer": "110"}
+{"kind": "days", "question": "Monday, Tuesday, Wednesday,", "answer": "Thursday"}
+{"kind": "days", "question": "Tuesday, Wednesday, Thursday,", "answer": "Friday"}
+{"kind": "days", "question": "Wednesday, Thursday, Friday,", "answer": "Saturday"}
+{"kind": "days", "question": "Thursday, Friday, Saturday,", "answer": "Sunday"}
+{"kind": "days", "question": "Friday, Saturday, Sunday,", "answer": "Monday"}
+{"kind": "days", "question": "Saturday, Sunday, Monday,", "answer": "Tuesday"}
+{"kind": "days", "question": "Sunday, Monday, Tuesday,", "answer": "Wednesday"}
+{"kind": "months", "question": "January, February, March,", "answer": "April"}
+{"kind": "months", "question": "March, April, May,", "answer": "June"}
+{"kind": "months", "question": "May, June, July,", "answer": "August"}
+{"kind": "months", "question": "July, August, September,", "answer": "October"}
+{"kind": "months", "question": "September, October, November,", "answer": "December"}
+{"kind": "letters", "question": "A, B, C, D,", "answer": "E"}
+{"kind": "letters", "question": "D, E, F, G,", "answer": "H"}
+{"kind": "letters", "question": "H, I, J, K,", "answer": "L"}
+{"kind": "letters", "question": "M, N, O, P,", "answer": "Q"}
+{"kind": "letters", "question": "S, T, U, V,", "answer": "W"}
