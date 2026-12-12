@@ -1,0 +1,211 @@
+Overwriting default num_fewshot of times_2_gen from None to 3
+Overwriting default num_fewshot of times_2_mc from None to 3
+Overwriting default num_fewshot of times_5_gen from None to 3
+Overwriting default num_fewshot of times_5_mc from None to 3
+Overwriting default num_fewshot of times_10_gen from None to 3
+Overwriting default num_fewshot of times_10_mc from None to 3
+Overwriting default num_fewshot of times_9_gen from None to 3
+Overwriting default num_fewshot of times_9_mc from None to 3
+Overwriting default num_fewshot of sequences_gen from None to 3
+Overwriting default num_fewshot of primes_next_gen from None to 3
+Overwriting default num_fewshot of maths_graded_gen from None to 3
+Overwriting default num_fewshot of maths_graded_mc from None to 3
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:00<00:00, 241.51it/s]
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:00<00:00, 876.19it/s]
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:00<00:00, 454.95it/s]
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:00<00:00, 892.07it/s]
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:00<00:00, 422.52it/s]
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:00<00:00, 894.78it/s]
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:00<00:00, 462.34it/s]
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:00<00:00, 884.84it/s]
+  0%|          | 0/33 [00:00<?, ?it/s]100%|██████████| 33/33 [00:00<00:00, 463.61it/s]
+  0%|          | 0/21 [00:00<?, ?it/s]100%|██████████| 21/21 [00:00<00:00, 467.84it/s]
+  0%|          | 0/60 [00:00<?, ?it/s] 78%|███████▊  | 47/60 [00:00<00:00, 469.56it/s]100%|██████████| 60/60 [00:00<00:00, 469.98it/s]
+  0%|          | 0/60 [00:00<?, ?it/s]100%|██████████| 60/60 [00:00<00:00, 919.83it/s]
+fatal: not a git repository (or any of the parent directories): .git
+times_2_gen: exact_match,first 0.000, exact_match_stderr,first 0.000
+times_2_mc: acc,none 0.083, acc_stderr,none 0.083
+times_5_gen: exact_match,first 0.083, exact_match_stderr,first 0.083
+times_5_mc: acc,none 0.083, acc_stderr,none 0.083
+times_10_gen: exact_match,first 0.083, exact_match_stderr,first 0.083
+times_10_mc: acc,none 0.083, acc_stderr,none 0.083
+times_9_gen: exact_match,first 0.000, exact_match_stderr,first 0.000
+times_9_mc: acc,none 0.000, acc_stderr,none 0.000
+sequences_gen: exact_match,first 0.758, exact_match_stderr,first 0.076
+primes_next_gen: exact_match,first 0.429, exact_match_stderr,first 0.111
+maths_graded_gen: exact_match,first 0.117, exact_match_stderr,first 0.042
+maths_graded_mc: acc,none 0.367, acc_stderr,none 0.063
+saved to /root/seedling/eval/results/best_3shot_mix
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Overwriting default num_fewshot of lambada_openai from None to 0
+Overwriting default num_fewshot of hellaswag from None to 0
+Overwriting default num_fewshot of piqa from None to 0
+Overwriting default num_fewshot of arc_easy from None to 0
+  0%|          | 0/500 [00:00<?, ?it/s] 10%|█         | 50/500 [00:00<00:00, 497.38it/s] 20%|██        | 101/500 [00:00<00:00, 501.96it/s] 30%|███       | 152/500 [00:00<00:00, 495.21it/s] 41%|████      | 203/500 [00:00<00:00, 500.90it/s] 51%|█████     | 255/500 [00:00<00:00, 504.56it/s] 61%|██████▏   | 307/500 [00:00<00:00, 507.14it/s] 72%|███████▏  | 359/500 [00:00<00:00, 508.88it/s] 82%|████████▏ | 411/500 [00:00<00:00, 510.89it/s] 93%|█████████▎| 463/500 [00:00<00:00, 512.33it/s]100%|██████████| 500/500 [00:00<00:00, 507.87it/s]
+  0%|          | 0/500 [00:00<?, ?it/s] 36%|███▌      | 178/500 [00:00<00:00, 1774.21it/s] 72%|███████▏  | 360/500 [00:00<00:00, 1798.36it/s]100%|██████████| 500/500 [00:00<00:00, 1799.07it/s]
+  0%|          | 0/500 [00:00<?, ?it/s] 19%|█▉        | 95/500 [00:00<00:00, 946.61it/s] 38%|███▊      | 191/500 [00:00<00:00, 950.64it/s] 57%|█████▋    | 287/500 [00:00<00:00, 951.01it/s] 77%|███████▋  | 383/500 [00:00<00:00, 952.06it/s] 96%|█████████▌| 479/500 [00:00<00:00, 952.10it/s]100%|██████████| 500/500 [00:00<00:00, 951.17it/s]
+  0%|          | 0/500 [00:00<?, ?it/s] 14%|█▎        | 68/500 [00:00<00:00, 678.35it/s] 27%|██▋       | 136/500 [00:00<00:00, 670.28it/s] 41%|████      | 204/500 [00:00<00:00, 674.25it/s] 55%|█████▍    | 273/500 [00:00<00:00, 676.94it/s] 68%|██████▊   | 341/500 [00:00<00:00, 677.27it/s] 82%|████████▏ | 409/500 [00:00<00:00, 676.96it/s] 95%|█████████▌| 477/500 [00:00<00:00, 676.90it/s]100%|██████████| 500/500 [00:00<00:00, 676.14it/s]
+bootstrapping for stddev: perplexity
+  0%|          | 0/100 [00:00<?, ?it/s]  1%|          | 1/100 [00:00<00:19,  5.01it/s]  6%|▌         | 6/100 [00:00<00:03, 23.78it/s] 57%|█████▋    | 57/100 [00:00<00:00, 201.46it/s]100%|██████████| 100/100 [00:00<00:00, 220.11it/s]
+fatal: not a git repository (or any of the parent directories): .git
+lambada_openai: perplexity,none 39.167, perplexity_stderr,none 4.812, acc,none 0.324, acc_stderr,none 0.021
+hellaswag: acc,none 0.358, acc_stderr,none 0.021, acc_norm,none 0.412, acc_norm_stderr,none 0.022
+piqa: acc,none 0.676, acc_stderr,none 0.021, acc_norm,none 0.670, acc_norm_stderr,none 0.021
+arc_easy: acc,none 0.530, acc_stderr,none 0.022, acc_norm,none 0.496, acc_norm_stderr,none 0.022
+saved to /root/seedling/eval/results/best_0shot_mix_bench
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1032.85it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1059.38it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1057.18it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1065.31it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1067.60it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1064.65it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1044.68it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1066.31it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1071.06it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1064.20it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1069.48it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1070.28it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1062.81it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1071.47it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1071.81it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1070.08it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1071.81it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1070.92it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1066.26it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1059.59it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1065.36it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1064.93it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1061.81it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1073.57it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1068.67it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1070.18it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1068.62it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1075.88it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1076.61it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1070.18it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1022.08it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1074.07it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1076.56it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1076.16it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1070.18it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1073.53it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1071.79it/s]
+  0%|          | 0/50 [00:00<?, ?it/s] 58%|█████▊    | 29/50 [00:00<00:00, 106.13it/s]100%|██████████| 50/50 [00:00<00:00, 170.20it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1053.58it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1057.52it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1067.61it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1070.48it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 946.49it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1038.68it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1054.45it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1059.98it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1062.49it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1062.04it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1064.57it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1066.18it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1069.41it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1069.48it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1063.43it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1069.99it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1074.26it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1068.18it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1074.48it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1071.19it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1072.47it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1062.04it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1009.04it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1071.91it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1074.42it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1072.12it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1072.34it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1074.00it/s]
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 1075.31it/s]
+fatal: not a git repository (or any of the parent directories): .git
+blimp_adjunct_island: acc,none 0.760, acc_stderr,none 0.061
+blimp_anaphor_gender_agreement: acc,none 1.000, acc_stderr,none 0.000
+blimp_anaphor_number_agreement: acc,none 1.000, acc_stderr,none 0.000
+blimp_animate_subject_passive: acc,none 0.820, acc_stderr,none 0.055
+blimp_animate_subject_trans: acc,none 1.000, acc_stderr,none 0.000
+blimp_causative: acc,none 0.680, acc_stderr,none 0.067
+blimp_complex_NP_island: acc,none 0.580, acc_stderr,none 0.071
+blimp_coordinate_structure_constraint_complex_left_branch: acc,none 0.760, acc_stderr,none 0.061
+blimp_coordinate_structure_constraint_object_extraction: acc,none 0.880, acc_stderr,none 0.046
+blimp_determiner_noun_agreement_1: acc,none 0.980, acc_stderr,none 0.020
+blimp_determiner_noun_agreement_2: acc,none 0.960, acc_stderr,none 0.028
+blimp_determiner_noun_agreement_irregular_1: acc,none 0.960, acc_stderr,none 0.028
+blimp_determiner_noun_agreement_irregular_2: acc,none 0.960, acc_stderr,none 0.028
+blimp_determiner_noun_agreement_with_adj_2: acc,none 0.960, acc_stderr,none 0.028
+blimp_determiner_noun_agreement_with_adj_irregular_1: acc,none 0.960, acc_stderr,none 0.028
+blimp_determiner_noun_agreement_with_adj_irregular_2: acc,none 0.940, acc_stderr,none 0.034
+blimp_determiner_noun_agreement_with_adjective_1: acc,none 0.960, acc_stderr,none 0.028
+blimp_distractor_agreement_relational_noun: acc,none 0.900, acc_stderr,none 0.043
+blimp_distractor_agreement_relative_clause: acc,none 0.760, acc_stderr,none 0.061
+blimp_drop_argument: acc,none 0.780, acc_stderr,none 0.059
+blimp_ellipsis_n_bar_1: acc,none 0.860, acc_stderr,none 0.050
+blimp_ellipsis_n_bar_2: acc,none 0.860, acc_stderr,none 0.050
+blimp_existential_there_object_raising: acc,none 0.840, acc_stderr,none 0.052
+blimp_existential_there_quantifiers_1: acc,none 1.000, acc_stderr,none 0.000
+blimp_existential_there_quantifiers_2: acc,none 0.240, acc_stderr,none 0.061
+blimp_existential_there_subject_raising: acc,none 0.920, acc_stderr,none 0.039
+blimp_expletive_it_object_raising: acc,none 0.780, acc_stderr,none 0.059
+blimp_inchoative: acc,none 0.540, acc_stderr,none 0.071
+blimp_intransitive: acc,none 0.860, acc_stderr,none 0.050
+blimp_irregular_past_participle_adjectives: acc,none 1.000, acc_stderr,none 0.000
+blimp_irregular_past_participle_verbs: acc,none 0.940, acc_stderr,none 0.034
+blimp_irregular_plural_subject_verb_agreement_1: acc,none 1.000, acc_stderr,none 0.000
+blimp_irregular_plural_subject_verb_agreement_2: acc,none 0.920, acc_stderr,none 0.039
+blimp_left_branch_island_echo_question: acc,none 0.560, acc_stderr,none 0.071
+blimp_left_branch_island_simple_question: acc,none 0.740, acc_stderr,none 0.063
+blimp_matrix_question_npi_licensor_present: acc,none 0.380, acc_stderr,none 0.069
+blimp_npi_present_1: acc,none 0.640, acc_stderr,none 0.069
+blimp_npi_present_2: acc,none 0.720, acc_stderr,none 0.064
+blimp_only_npi_licensor_present: acc,none 0.900, acc_stderr,none 0.043
+blimp_only_npi_scope: acc,none 0.620, acc_stderr,none 0.069
+blimp_passive_1: acc,none 0.860, acc_stderr,none 0.050
+blimp_passive_2: acc,none 0.940, acc_stderr,none 0.034
+blimp_principle_A_c_command: acc,none 0.660, acc_stderr,none 0.068
+blimp_principle_A_case_1: acc,none 1.000, acc_stderr,none 0.000
+blimp_principle_A_case_2: acc,none 0.940, acc_stderr,none 0.034
+blimp_principle_A_domain_1: acc,none 0.960, acc_stderr,none 0.028
+blimp_principle_A_domain_2: acc,none 0.660, acc_stderr,none 0.068
+blimp_principle_A_domain_3: acc,none 0.700, acc_stderr,none 0.065
+blimp_principle_A_reconstruction: acc,none 0.360, acc_stderr,none 0.069
+blimp_regular_plural_subject_verb_agreement_1: acc,none 0.940, acc_stderr,none 0.034
+blimp_regular_plural_subject_verb_agreement_2: acc,none 0.940, acc_stderr,none 0.034
+blimp_sentential_negation_npi_licensor_present: acc,none 1.000, acc_stderr,none 0.000
+blimp_sentential_negation_npi_scope: acc,none 0.800, acc_stderr,none 0.057
+blimp_sentential_subject_island: acc,none 0.440, acc_stderr,none 0.071
+blimp_superlative_quantifiers_1: acc,none 0.840, acc_stderr,none 0.052
+blimp_superlative_quantifiers_2: acc,none 0.920, acc_stderr,none 0.039
+blimp_tough_vs_raising_1: acc,none 0.580, acc_stderr,none 0.071
+blimp_tough_vs_raising_2: acc,none 0.840, acc_stderr,none 0.052
+blimp_transitive: acc,none 0.740, acc_stderr,none 0.063
+blimp_wh_island: acc,none 0.800, acc_stderr,none 0.057
+blimp_wh_questions_object_gap: acc,none 0.940, acc_stderr,none 0.034
+blimp_wh_questions_subject_gap: acc,none 0.920, acc_stderr,none 0.039
+blimp_wh_questions_subject_gap_long_distance: acc,none 0.920, acc_stderr,none 0.039
+blimp_wh_vs_that_no_gap: acc,none 0.980, acc_stderr,none 0.020
+blimp_wh_vs_that_no_gap_long_distance: acc,none 1.000, acc_stderr,none 0.000
+blimp_wh_vs_that_with_gap: acc,none 0.480, acc_stderr,none 0.071
+blimp_wh_vs_that_with_gap_long_distance: acc,none 0.300, acc_stderr,none 0.065
+blimp: acc,none 0.812, acc_stderr,none 0.006
+saved to /root/seedling/eval/results/best_0shot_mix_blimp
+
+results/best_3shot_mix
+| Level | Written | Chosen | P(correct) | Rank | Distance |
+|---|---|---|---|---|---|
+| *Chance* | *0%* | *10%* | *.10* | *5.5* | – |
+| 1. count_on | 100% | 100% | 0.85 | 1.0 | 0.0 |
+| 2. add_1 | 0% | 20% | 0.16 | 3.0 | 2.8 |
+| 3. doubles | 0% | 20% | 0.20 | 3.4 | 2.4 |
+| 4. times_10 | 0% | 60% | 0.25 | 1.8 | 1.8 |
+| 5. times_2 | 20% | 20% | 0.10 | 4.8 | 4.6 |
+| 6. add_single | 0% | 20% | 0.13 | 4.6 | 2.8 |
+| 7. subtract_single | 20% | 40% | 0.19 | 3.0 | 1.6 |
+| 8. times_5 | 0% | 60% | 0.23 | 2.8 | 2.2 |
+| 9. add_2digit | 0% | 20% | 0.11 | 5.2 | 2.8 |
+| 10. add_2digit_carry | 0% | 20% | 0.10 | 5.8 | 4.4 |
+| 11. times_9 | 0% | 40% | 0.16 | 2.6 | 1.0 |
+| 12. times_2digit | 0% | 20% | 0.20 | 4.2 | 3.0 |
+ALL DONE

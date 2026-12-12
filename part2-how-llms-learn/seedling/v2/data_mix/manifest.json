@@ -1,0 +1,29 @@
+{
+  "sources": {
+    "fineweb": {
+      "dataset": "HuggingFaceFW/fineweb",
+      "version": "9bb295ddab0e05d785b879661af7260fed5140fc",
+      "subset": "sample/100BT",
+      "documents": 29388974,
+      "last_file": "sample/100BT/002_00007.parquet"
+    },
+    "edu": {
+      "dataset": "HuggingFaceFW/fineweb-edu",
+      "version": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+      "subset": "sample/100BT",
+      "documents": 19641026,
+      "last_file": "sample/100BT/002_00006.parquet"
+    }
+  },
+  "rule": "next document from the source with the smaller sum of the dataset's token_count so far (ties: fineweb); files in name order, rows in file order; empty documents and documents whose id was already used are skipped; every 200th used document of each source goes to validation; each document is followed by <|endoftext|>; documents go in batches of 10,000 and writing stops after the batch that takes train tokens past the target",
+  "target_train_tokens": 40000000000,
+  "tokens": {
+    "train_fineweb": 19987319346,
+    "train_edu": 20013895434,
+    "val_fineweb": 100761569,
+    "val_edu": 100287058
+  },
+  "duplicates_skipped": 28704,
+  "tokenizer_vocab_md5": "bf5ede0aa9085b9ac1bf88940444cab8",
+  "tokenizer_merges_md5": "154f5ab23dc78491a7040255800f3ed1"
+}
