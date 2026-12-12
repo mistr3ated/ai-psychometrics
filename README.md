@@ -27,7 +27,7 @@ The folders follow the six parts of the book. Each one links to the chapter it b
 **Seedling** is a GPT-style language model written from scratch in PyTorch to show that psychologists can build and study their own LLMs.
 
 - [**v1**](part2-how-llms-learn/seedling/v1) (released 7 July 2025): about 50 million parameters in a single script, validation loss 4.64. Kept exactly as first published; see also the `seedling-v1` release.
-- [**v2**](part2-how-llms-learn/seedling/v2) (December 2026): about 124 million parameters, modular code with one file per chapter of the book, trained on a rented A100 for US$6.48, validation loss 3.36 (perplexity 29).
+- [**v2**](part2-how-llms-learn/seedling/v2) (December 2026): about 124 million parameters, modular code with one file per chapter of the book, trained on 20 billion tokens of FineWeb and FineWeb-Edu on a rented A100 for US$65.74: validation loss 3.15 (perplexity 23), WikiText-2 .956 bits per byte. Tested against six open models of 124M–410M parameters in [`seedling/eval`](part2-how-llms-learn/seedling/eval).
 
 ## Part 3: Psychometric AI methods & tools
 
