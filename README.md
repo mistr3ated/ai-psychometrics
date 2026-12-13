@@ -66,7 +66,7 @@ The folders follow the six parts of the book. Each one links to the chapter it b
 
 ## Papers
 
-Preprints and conference material referred to in the book are in [`papers`](papers): convex hulls for Likert scoring, free text factor analysis, pseudo intercepts, vision transformers for matrix reasoning item parameters, and the July 2026 European Conference on Personality presentation.
+Preprints and conference material referred to in the book are in [`papers`](papers): pseudo factor analysis from the Psychometric Society conference and EPM journal, convex hulls for Likert scoring, free text factor analysis, pseudo intercepts, vision transformers for matrix reasoning item parameters, and the July 2026 European Conference on Personality presentation.
 
 ## Licensing
 
