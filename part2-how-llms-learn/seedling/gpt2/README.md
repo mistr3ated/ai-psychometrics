@@ -9,7 +9,7 @@ A small GPT-style language model (12 layers, 12 heads, 768-dimensional embedding
 | Parameters | 124.5M (85.1M excluding embeddings) |
 | Training data | FineWeb + FineWeb-Edu, half each (Penedo et al., 2024); each token seen once |
 | Training tokens | 20B (76,293 steps of 262,144 tokens) |
-| Best validation loss | 3.15 (perplexity 23.3) on held-out FineWeb + FineWeb-Edu |
+| Best validation loss | 3.150 (perplexity 23.3) on held-out FineWeb + FineWeb-Edu |
 | WikiText-2 bits per byte | .956 (GPT-2 small: .977) |
 | Hardware and time | 1× NVIDIA A100 SXM 80GB, 29.6 h of training |
 | Training cost | US$65.74 |
