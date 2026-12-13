@@ -88,13 +88,13 @@ def fig_loss(m, ev, info, out, compare=None):
             markevery=max(1, len(vt) // 30))   # about 30 markers, so the training line shows through
     chance = math.log(info["vocab"])
     ax.axhline(chance, color=INK_3, lw=1, ls="--")
-    ax.text(t[-1], chance, f"Random guessing: ln {info['vocab']:,} = {chance:.2f}", color=INK_2,
+    ax.text(t[-1], chance, f"Random guessing: ln {info['vocab']:,} = {chance:.3f}", color=INK_2,
             fontsize=9, ha="right", va="bottom")
     if compare:
         ax.axhline(compare, color=INK_3, lw=1, ls=":")
-        ax.text(t[-1], compare, f"Earlier model: {compare:.2f}", color=INK_2, fontsize=9, ha="right", va="bottom")
+        ax.text(t[-1], compare, f"Earlier model: {compare:.3f}", color=INK_2, fontsize=9, ha="right", va="bottom")
     best = ev[int(np.argmin(vy))]
-    ax.annotate(f"{best['val_loss']:.2f} (perplexity {math.exp(best['val_loss']):.0f})",
+    ax.annotate(f"{best['val_loss']:.3f} (perplexity {math.exp(best['val_loss']):.0f})",
                 (best["tokens"] / div, best["val_loss"]), xytext=(-8, 12), textcoords="offset points",
                 ha="right", color=INK, fontsize=10)
     ax.set_ylabel("Cross-entropy loss")
@@ -238,7 +238,7 @@ def fig_samples(ev, out):
     blocks = []
     for e in pick_checks(ev):
         text = " ".join(e["samples"][prompt].replace("\ufffd", "").split())   # drop broken byte characters
-        blocks.append((f"Step {e['step']:,}  ·  loss {e['val_loss']:.2f}", textwrap.wrap(prompt + " " + text, 90)))
+        blocks.append((f"Step {e['step']:,}  ·  loss {e['val_loss']:.3f}", textwrap.wrap(prompt + " " + text, 90)))
     line_h = 0.24                                   # inches per line of text
     n_lines = sum(1 + len(body) + 0.8 for _, body in blocks)
     fig = plt.figure(figsize=(9, 0.6 + n_lines * line_h))
