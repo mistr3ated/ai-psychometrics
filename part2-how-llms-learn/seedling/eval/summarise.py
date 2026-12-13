@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, "results")
 
 MODELS = [  # (results folder prefix, label)
-    ("best", "Seedling v2 (124M, FineWeb mix, 20B tokens)"),
+    ("best", "seedling-124m-gpt2 (124M, FineWeb mix, 20B tokens)"),
     ("gpt2", "GPT-2 small (124M)"),
     ("SmolLM2-135M", "SmolLM2-135M"),
     ("pythia-160m", "Pythia-160M"),

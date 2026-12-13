@@ -7,7 +7,7 @@
 # and reads the next-token scores (logits) back. Every Seedling version must keep that interface:
 # the checkpoint holds its own model_config, and the forward pass returns the logits first.
 #
-#     model = SeedlingLM(code_dir="../v2", checkpoint="../v2/run/best.pt", data_dir="../v2/data")
+#     model = SeedlingLM(code_dir="../gpt2", checkpoint="../gpt2/runs/124M/best.pt", data_dir="../gpt2/data")
 
 import importlib
 import os

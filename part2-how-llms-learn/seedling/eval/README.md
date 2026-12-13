@@ -5,13 +5,13 @@ tests to six open comparison models (GPT-2 small and medium, Pythia-160M and 410
 Seedling is a base model, so it is never asked questions in chat form: answers are scored on log-likelihood
 (the probability the model gives each option) or, for short exact answers, written greedily and checked.
 
-![Seedling v2 and six open models](figures/seedling_v2_model_comparison.png)
+![seedling-124m-gpt2 and six open models](figures/seedling_124m_gpt2_model_comparison.png)
 
 | File | What it does |
 |---|---|
 | `seedling_lm.py` | The adapter. Loads a checkpoint with that version's own `load_model` and `load_tokenizer`, passes tokens in, reads the logits back. Works for every Seedling version that keeps this interface |
 | `run_eval.py` | Runs tasks and saves the scores and every item's responses to `results/` |
-| `run_table.sh` | Every test in the table, for Seedling v2 and the six comparison models |
+| `run_table.sh` | Every test in the table, for seedling-124m-gpt2 and the six comparison models |
 | `tasks/make_tasks.py` | Writes our own items and task files into `tasks/easy/` |
 | `maths_analysis.py` | Item-level results for the graded maths: probability on the answer, its rank, distance of the model's pick |
 | `summarise.py` | Reads the scores from `results/` into `results/summary.md` |
@@ -47,7 +47,7 @@ tokens for every model. "–" means there is no defined guessing rate. The times
 are not in the table; `primes_is` (is n prime?) was dropped because every model was at chance.
 
 The comparison models were tested on 10 December 2026 (graded maths, WikiText, sequences and next prime on
-12 December; sequences and next prime on CPU in 32-bit precision) and Seedling v2 on 12 December, with the
+12 December; sequences and next prime on CPU in 32-bit precision) and seedling-124m-gpt2 on 12 December, with the
 settings in `run_table.sh`.
 
 Checked 10 Dec 2026: the adapter's log-likelihood of a 1,024-token text equals Seedling's own cross-entropy

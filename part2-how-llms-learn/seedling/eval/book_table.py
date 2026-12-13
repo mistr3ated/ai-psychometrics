@@ -1,4 +1,4 @@
-"""Seedling v2 against six comparison models on every test, in the book's chart style."""
+"""seedling-124m-gpt2 against six comparison models on every test, in the book's chart style."""
 import sys
 from pathlib import Path
 import matplotlib.pyplot as plt
@@ -13,7 +13,7 @@ import chart_style as cs
 from summarise import MODELS, TESTS, scores
 
 DROP = {"9 times table"}   # left out of the book table
-models = ["Guessing", "Seedling\nv2\n124M", "GPT-2\nsmall\n124M", "SmolLM2\n\n135M", "Pythia\n\n160M",
+models = ["Guessing", "seedling-\n124m-gpt2\n124M", "GPT-2\nsmall\n124M", "SmolLM2\n\n135M", "Pythia\n\n160M",
           "GPT-2\nmedium\n355M", "SmolLM2\n\n360M", "Pythia\n\n410M"]
 s_ = scores()
 tests = [(name, g, [round(100 * s_[p][name]) for p, _ in MODELS]) for name, g, kind, *_ in TESTS
@@ -44,9 +44,9 @@ for (r, c), cell in t.get_celld().items():
     cell.set_facecolor(cs.YELLOW["fill"] if c == 2 else ("#F7F7F7" if r % 2 else "white"))
     if c == 2:
         cell.get_text().set_fontweight("bold")
-ax.set_title("Seedling v2 and six open models (124M–410M parameters)", pad=34)
-ax.text(0, 1.0, "Seedling v2: 124M parameters, 20B tokens of FineWeb and FineWeb-Edu (50/50). "
+ax.set_title("seedling-124m-gpt2 and six open models (124M–410M parameters)", pad=34)
+ax.text(0, 1.0, "seedling-124m-gpt2: 124M parameters, 20B tokens of FineWeb and FineWeb-Edu (50/50). "
         "Maths, sequence and prime tests 3-shot; others 0-shot.\n"
         "First 500 items of LAMBADA, HellaSwag (ActivityNet only), PIQA and ARC-Easy; 50 pairs per BLiMP subtest. "
         "– = no defined guessing rate.", transform=ax.transAxes, fontsize=9.5, color=cs.GREY, va="bottom")
-cs.save(fig, HERE / "figures" / "seedling_v2_model_comparison")
+cs.save(fig, HERE / "figures" / "seedling_124m_gpt2_model_comparison")

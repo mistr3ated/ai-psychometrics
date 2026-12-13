@@ -20,8 +20,8 @@ nohup bash -c "python tokenization.py --source fineweb-mix --tokens 40e9 --data-
   python training.py --size 124M --gpu-cost ${1:-0} --data-dir $LOCAL --out-dir $OUT/124M > train_124M.log 2>&1 && \
   python plots.py --run-dir $OUT/124M --data-dir $LOCAL --out $OUT/124M/figures > plots_124M.log 2>&1; \
   cd ../eval && \
-  python run_eval.py --code-dir ../v2 --data-dir $LOCAL --checkpoint $OUT/124M/best.pt --tasks $OWN --fewshot 3 --batch-size 32 --label _mix > eval_124M.log 2>&1; \
-  python run_eval.py --code-dir ../v2 --data-dir $LOCAL --checkpoint $OUT/124M/best.pt --tasks lambada_openai,hellaswag,piqa,arc_easy --limit 500 --label _mix_bench --batch-size 32 >> eval_124M.log 2>&1; \
-  python run_eval.py --code-dir ../v2 --data-dir $LOCAL --checkpoint $OUT/124M/best.pt --tasks blimp --limit 50 --label _mix_blimp --batch-size 32 >> eval_124M.log 2>&1; \
+  python run_eval.py --code-dir ../gpt2 --data-dir $LOCAL --checkpoint $OUT/124M/best.pt --tasks $OWN --fewshot 3 --batch-size 32 --label _mix > eval_124M.log 2>&1; \
+  python run_eval.py --code-dir ../gpt2 --data-dir $LOCAL --checkpoint $OUT/124M/best.pt --tasks lambada_openai,hellaswag,piqa,arc_easy --limit 500 --label _mix_bench --batch-size 32 >> eval_124M.log 2>&1; \
+  python run_eval.py --code-dir ../gpt2 --data-dir $LOCAL --checkpoint $OUT/124M/best.pt --tasks blimp --limit 50 --label _mix_blimp --batch-size 32 >> eval_124M.log 2>&1; \
   tar czf $OUT/results_124M.tgz results; echo ALL DONE >> eval_124M.log" > /dev/null 2>&1 &
 echo "started; follow with: tail -f prep.log, then tail -f train_124M.log"

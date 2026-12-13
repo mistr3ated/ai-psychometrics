@@ -1,7 +1,7 @@
 | Model | 9 times table | Graded maths, written | Graded maths, chosen | Next in a sequence | Next prime | Grammar (BLiMP) | Last word (LAMBADA) | Story ending (HellaSwag) | Physical sense (PIQA) | Science (ARC-Easy) | WikiText-2 bits per byte |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | *Guessing* | *–* | *–* | *10%* | *–* | *–* | *50%* | *–* | *25%* | *50%* | *25%* | *–* |
-| Seedling v2 (124M, FineWeb mix, 20B tokens) | 0% | 12% | 37% | 73% | 14% | 81% | 32% | 41% | 67% | 53% | 0.956 |
+| seedling-124m-gpt2 (124M, FineWeb mix, 20B tokens) | 0% | 12% | 37% | 73% | 14% | 81% | 32% | 41% | 67% | 53% | 0.956 |
 | GPT-2 small (124M) | 8% | 13% | 30% | 79% | 38% | 83% | 32% | 40% | 62% | 42% | 0.977 |
 | SmolLM2-135M | 83% | 60% | 83% | 88% | 48% | 80% | 43% | 44% | 70% | 61% | 0.874 |
 | Pythia-160M | 0% | 8% | 23% | 73% | 10% | 78% | 33% | 40% | 64% | 44% | 0.972 |

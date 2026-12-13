@@ -296,7 +296,7 @@ if __name__ == "__main__":
     args = p.parse_args()
     cfg = DataConfig(data_dir=args.data_dir, target_gb=args.gb)
     if args.source == "fineweb-mix":
-        # Uses the tokenizer already in data/tokenizer/ (Seedling v2's), so every model shares one vocabulary
+        # Uses the tokenizer already in data/tokenizer/ (seedling-124m-gpt2's), so every model shares one vocabulary
         write_mix_token_files(cfg, load_tokenizer(cfg.data_dir), args.tokens)
     else:
         text_path = download(cfg)

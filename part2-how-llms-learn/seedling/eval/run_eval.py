@@ -2,7 +2,7 @@
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
 # Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
 #
-#     python run_eval.py --code-dir ../v2 --checkpoint ../v2/run/best.pt --tasks nine_times_gen,nine_times_mc
+#     python run_eval.py --code-dir ../gpt2 --checkpoint ../gpt2/runs/124M/best.pt --tasks nine_times_gen,nine_times_mc
 #     python run_eval.py ... --tasks hellaswag,piqa,arc_easy      # the harness's own tasks work too
 #     python run_eval.py --hf gpt2 --tasks ...                     # a comparison model from Hugging Face
 #
@@ -24,7 +24,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("--code-dir", help="the Seedling version's code folder, e.g. ../v2")
+    p.add_argument("--code-dir", help="the Seedling version's code folder, e.g. ../gpt2")
     p.add_argument("--checkpoint")
     p.add_argument("--hf", help="a Hugging Face model name instead of Seedling, e.g. gpt2")
     p.add_argument("--data-dir", help="folder holding tokenizer/ (default: <code-dir>/data)")

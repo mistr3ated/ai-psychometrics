@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="621.508797pt" height="400.915pt" viewBox="0 0 621.508797 400.915" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="657.080359pt" height="400.915pt" viewBox="0 0 657.080359 400.915" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-12T13:17:31.534712</dc:date>
+    <dc:date>2026-12-13T15:45:25.939781</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,8 +22,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 400.915 
-L 621.508797 400.915 
-L 621.508797 -0 
+L 657.080359 400.915 
+L 657.080359 -0 
 L 0 -0 
 z
 " style="fill: #ffffff"/>
@@ -61,8 +61,8 @@ z
 " style="fill: #f7de7e; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
     </g>
     <g id="text_3">
-     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(194.304148 105.546)">Seedling</text>
-     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(208.801297 117.1455)">v2</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(192.902898 105.546)">seedling-</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(189.636531 117.1455)">124m-gpt2</text>
      <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(201.681492 128.745)">124M</text>
     </g>
     <g id="patch_5">
@@ -1136,11 +1136,11 @@ z
     </g>
    </g>
    <g id="text_100">
-    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b6b6b" transform="translate(23.4945 43.985)">Seedling v2: 124M parameters, 20B tokens of FineWeb and FineWeb-Edu (50/50). Maths, sequence and prime tests 3-shot; others 0-shot.</text>
+    <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b6b6b" transform="translate(23.4945 43.985)">seedling-124m-gpt2: 124M parameters, 20B tokens of FineWeb and FineWeb-Edu (50/50). Maths, sequence and prime tests 3-shot; others 0-shot.</text>
     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b6b6b" transform="translate(23.4945 55.3185)">First 500 items of LAMBADA, HellaSwag (ActivityNet only), PIQA and ARC-Easy; 50 pairs per BLiMP subtest. – = no defined guessing rate.</text>
    </g>
    <g id="text_101">
-    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="23.4945" y="23.475" transform="rotate(-0 23.4945 23.475)">Seedling v2 and six open models (124M–410M parameters)</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="23.4945" y="23.475" transform="rotate(-0 23.4945 23.475)">seedling-124m-gpt2 and six open models (124M–410M parameters)</text>
    </g>
   </g>
  </g>
