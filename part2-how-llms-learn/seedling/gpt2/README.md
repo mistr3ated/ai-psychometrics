@@ -41,8 +41,14 @@ training, is in `figures/summary.md`.
 | `runs/124M/metrics.jsonl` | Training loss, learning rate and gradient norm at every step |
 | `runs/124M/evals.jsonl` | Validation loss every 250 steps, loss by position and text samples |
 | `runs/124M/attention/` | Attention weights for one sentence every 250 steps (used for the attention figure) |
-| `runs/124M/*.log` | Logs: data preparation, training, the resumed training, tests |
+| `runs/124M/*.log` | Logs: data preparation, training, the resumed training, tests (see the note below) |
 | `figures/` | Figures of the run and `summary.md` |
+
+`eval_124M.log` is the first round of tests, run on the GPU straight after training. The 3-shot tests were run
+again on 12 December with fixed worked examples (task version 2.0), so next in a sequence and next prime in the
+log (.758, .429) differ from the published scores (73%, 14%); the published scores are in
+`../eval/results/best_3shot_mix/`. The log's "not a git repository" lines are the harness noting that the code
+folder on the GPU machine had no version history; they do not affect the results.
 
 `python plots.py --run-dir runs/124M` redraws the figures from these files (the prompt tree also needs the saved
 models). The training data and model weights are not included; `tokenization.py` downloads the data and reuses
