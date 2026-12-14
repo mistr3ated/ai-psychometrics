@@ -14,8 +14,9 @@ import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES = os.path.join(HERE, "results")
 
-MODELS = [  # (results folder prefix, label)
-    ("best", "seedling-124m-gpt2 (124M, FineWeb mix, 20B tokens)"),
+MODELS = [  # (results folder prefix, label); Seedling models are "best" + the label of their results folders
+    ("best_mix", "seedling-124m-gpt2 (124M, FineWeb mix, 20B tokens)"),
+    ("best_llama", "seedling-124m-llama (124M, FineWeb mix, 20B tokens)"),
     ("gpt2", "GPT-2 small (124M)"),
     ("SmolLM2-135M", "SmolLM2-135M"),
     ("pythia-160m", "Pythia-160M"),
@@ -83,10 +84,13 @@ TESTS = [
 
 
 def folders(prefix):
-    """The results folders for one model (Seedling's carry the label _mix; its maths are in its 3-shot folder)."""
-    tag = "_mix" if prefix == "best" else ""
-    return {"3shot": f"{prefix}_3shot{tag}", "maths": f"{prefix}_3shot{tag}" if prefix == "best" else f"{prefix}_3shot_maths",
-            "bench": f"{prefix}_0shot{tag}_bench", "blimp": f"{prefix}_0shot{tag}_blimp", "wiki": f"{prefix}_0shot{tag}_wiki"}
+    """The results folders for one model (a Seedling model's carry its label, e.g. _mix; its maths are in its 3-shot folder)."""
+    if prefix.startswith("best_"):
+        tag = prefix[4:]
+        return {"3shot": f"best_3shot{tag}", "maths": f"best_3shot{tag}", "bench": f"best_0shot{tag}_bench",
+                "blimp": f"best_0shot{tag}_blimp", "wiki": f"best_0shot{tag}_wiki"}
+    return {"3shot": f"{prefix}_3shot", "maths": f"{prefix}_3shot_maths", "bench": f"{prefix}_0shot_bench",
+            "blimp": f"{prefix}_0shot_blimp", "wiki": f"{prefix}_0shot_wiki"}
 
 
 def scores():

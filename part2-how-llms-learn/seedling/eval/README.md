@@ -7,21 +7,24 @@ Seedling is a base model, so it is never asked questions in chat form: answers a
 
 ![seedling-124m-gpt2 and six open models](figures/seedling_124m_gpt2_model_comparison.png)
 
+![seedling-124m-llama and six open models](figures/seedling_124m_llama_model_comparison.png)
+
 | File | What it does |
 |---|---|
 | `seedling_lm.py` | The adapter. Loads a checkpoint with that version's own `load_model` and `load_tokenizer`, passes tokens in, reads the logits back. Works for every Seedling version that keeps this interface |
 | `run_eval.py` | Runs tasks and saves the scores and every item's responses to `results/` |
-| `run_table.sh` | Every test in the table, for seedling-124m-gpt2 and the six comparison models |
+| `run_table.sh` | Every test in the table, for a Seedling model and the six comparison models |
 | `tasks/make_tasks.py` | Writes our own items and task files into `tasks/easy/` |
 | `maths_analysis.py` | Item-level results for the graded maths: probability on the answer, its rank, distance of the model's pick |
 | `summarise.py` | Reads the scores from `results/` into `results/summary.md` |
-| `book_table.py` | Draws the table in `figures/` from the same scores |
+| `book_table.py` | Draws the table in `figures/` from the same scores, for seedling-124m-gpt2 or (`python book_table.py llama`) seedling-124m-llama |
 | `results/` | `results.json` for every model and test, and `maths_items.csv` for the graded maths |
 
 ```bash
 python3 -m venv --system-site-packages .venv && .venv/bin/pip install -r requirements.txt "lm_eval[hf]==0.4.13"
 bash run_table.sh                     # on a GPU; the six comparison models download from Hugging Face
-python summarise.py && python book_table.py
+CODE=../llama SEEDLING=../llama/runs/small/best.pt LABEL=_llama bash run_table.sh seedling   # seedling-124m-llama
+python summarise.py && python book_table.py && python book_table.py llama
 ```
 
 ## The tests
@@ -43,12 +46,14 @@ Each of our own tests uses the same three worked examples before every question;
 no item's answer appears in them. The 500-item tests and BLiMP use the first items
 of each test (the harness's `--limit`); every model gets the same items. The first 500 HellaSwag items all come
 from ActivityNet, so these scores should not be set against published full-test scores. The context is 1,024
-tokens for every model. "–" means there is no defined guessing rate. The times tables (`times_*`) are run too but
-are not in the table; `primes_is` (is n prime?) was dropped because every model was at chance.
+tokens for every model. "–" means there is no defined guessing rate. The times tables (`times_*`) are run too; the 9 times
+table is in `results/summary.md` but not in the figures, and the other tables are in neither. `primes_is` (is n
+prime?) was dropped because every model was at chance.
 
 The comparison models were tested on 10 December 2026 (graded maths, WikiText, sequences and next prime on
-12 December; sequences and next prime on CPU in 32-bit precision) and seedling-124m-gpt2 on 12 December, with the
-settings in `run_table.sh`.
+12 December; sequences and next prime on CPU in 32-bit precision), seedling-124m-gpt2 on 12 December and
+seedling-124m-llama on 13 and 14 December, with the settings in `run_table.sh`. Both Seedling models took the 0-shot tests
+on the GPU straight after training and the 3-shot tests on a Mac.
 
 Checked 10 Dec 2026: the adapter's log-likelihood of a 1,024-token text equals Seedling's own cross-entropy
 on the same tokens (−5,668.771 both), and batched and single scoring agree. The per-item files
