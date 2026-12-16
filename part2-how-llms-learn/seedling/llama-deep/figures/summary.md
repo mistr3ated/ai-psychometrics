@@ -4,7 +4,7 @@
 - Training tokens: 19,999,752,192 in 76,293 steps of 262,144
 - Training data available: 40,001,214,780 tokens; epochs: 1
 - Hardware: NVIDIA A100-SXM4-80GB; time: 40.88 h; cost: $90.75
-- Best validation loss: 3.1054 at step 76,293 (perplexity 22.3)
+- Best validation loss: 3.105 at step 76,293 (perplexity 22.318)
 
 ## Samples
 

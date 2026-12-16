@@ -29,7 +29,7 @@ Small (Brown et al., 2020, Table 2.1).
 |---|---|
 | Training data | FineWeb + FineWeb-Edu, half each (Penedo et al., 2024); each token seen once |
 | Training tokens | 20B (76,293 steps of 262,144 tokens) |
-| Best validation loss | 3.128 (perplexity 22.8) on held-out FineWeb + FineWeb-Edu (seedling-124m-gpt2: 3.150) |
+| Best validation loss | 3.128 (perplexity 22.828) on held-out FineWeb + FineWeb-Edu (seedling-124m-gpt2: 3.150) |
 | WikiText-2 bits per byte | .951 (seedling-124m-gpt2: .956; GPT-2 small: .977) |
 | Hardware and time | 1× NVIDIA A100 SXM 80GB, 31.5 h of training |
 | Training cost | US$70.03 |

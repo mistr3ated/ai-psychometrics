@@ -32,7 +32,7 @@ seed 1974, and the settings of GPT-3 Small (Brown et al., 2020, Table 2.1), incl
 |---|---|
 | Training data | FineWeb + FineWeb-Edu, half each (Penedo et al., 2024); each token seen once |
 | Training tokens | 20B (76,293 steps of 262,144 tokens) |
-| Best validation loss | 3.105 (perplexity 22.3) on held-out FineWeb + FineWeb-Edu (seedling-124m-llama: 3.128; seedling-124m-gpt2: 3.150) |
+| Best validation loss | 3.105 (perplexity 22.318) on held-out FineWeb + FineWeb-Edu (seedling-124m-llama: 3.128; seedling-124m-gpt2: 3.150) |
 | WikiText-2 bits per byte | .945 (seedling-124m-llama: .951; seedling-124m-gpt2: .956; GPT-2 small: .977) |
 | Hardware and time | 1× NVIDIA A100 SXM 80GB, 40.9 h of training |
 | Training cost | US$90.75 |

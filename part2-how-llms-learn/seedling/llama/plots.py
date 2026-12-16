@@ -94,7 +94,7 @@ def fig_loss(m, ev, info, out, compare=None):
         ax.axhline(compare, color=INK_3, lw=1, ls=":")
         ax.text(t[-1], compare, f"Earlier model: {compare:.3f}", color=INK_2, fontsize=9, ha="right", va="bottom")
     best = ev[int(np.argmin(vy))]
-    ax.annotate(f"{best['val_loss']:.3f} (perplexity {math.exp(best['val_loss']):.0f})",
+    ax.annotate(f"{best['val_loss']:.3f} (perplexity {math.exp(best['val_loss']):.3f})",
                 (best["tokens"] / div, best["val_loss"]), xytext=(-8, 12), textcoords="offset points",
                 ha="right", color=INK, fontsize=10)
     ax.set_ylabel("Cross-entropy loss")
@@ -319,7 +319,7 @@ def write_text(m, ev, info, out, run_dir):
         f"- Training tokens: {m[-1]['tokens']:,} in {m[-1]['step']:,} steps of {info['tokens_per_step']:,}",
         f"- Training data available: {info['train_tokens_available']:,} tokens; epochs: {m[-1]['epoch'] + 1}",
         f"- Hardware: {info['device']}; time: {hours:.2f} h" + (f"; cost: ${hours * cost:.2f}" if cost else ""),
-        f"- Best validation loss: {best['val_loss']:.4f} at step {best['step']:,} (perplexity {math.exp(best['val_loss']):.1f})",
+        f"- Best validation loss: {best['val_loss']:.3f} at step {best['step']:,} (perplexity {math.exp(best['val_loss']):.3f})",
         "", "## Samples", "",
     ]
     for e in ev:
