@@ -28,9 +28,9 @@ The folders follow the six parts of the book. Each one links to the chapter it b
 
 [**seedling-124m-gpt2**](part2-how-llms-learn/seedling/gpt2) (December 2026) has about 124 million parameters, in modular code with one file per chapter of the book. It was trained on 20 billion tokens of FineWeb and FineWeb-Edu on a rented A100 for US$65.74, reaching a validation loss of 3.150 (perplexity 23.336) and .956 bits per byte on WikiText-2; see the `seedling-124m-gpt2` release.
 
-[**seedling-124m-llama**](part2-how-llms-learn/seedling/llama) (December 2026) is the Llama 3-style model in the suite, at 124.8 million parameters. Trained on the same 20 billion tokens in the same order, on a rented A100 for US$70.03, it reached a validation loss of 3.128 (perplexity 22.828) and .951 bits per byte on WikiText-2; see the `seedling-124m-llama` release.
+[**seedling-124m-llama**](part2-how-llms-learn/seedling/llama) (December 2026) is the Llama 3-style model in the suite, at 124.8 million parameters. Trained with the same seed on the same 20 billion tokens in the same order, on a rented A100 for US$70.03, it reached a validation loss of 3.128 (perplexity 22.828) and .951 bits per byte on WikiText-2; see the `seedling-124m-llama` release.
 
-[**seedling-124m-llama-deep**](part2-how-llms-learn/seedling/llama-deep) (December 2026) is seedling-124m-llama made deep and narrow, at 124.6 million parameters in 27 layers of 576 dimensions. Trained on the same 20 billion tokens in the same order, on a rented A100 for US$90.75, it reached a validation loss of 3.105 (perplexity 22.318) and .945 bits per byte on WikiText-2; see the `seedling-124m-llama-deep` release.
+[**seedling-124m-llama-deep**](part2-how-llms-learn/seedling/llama-deep) (December 2026) is seedling-124m-llama made deep and narrow, at 124.6 million parameters in 27 layers of 576 dimensions. Trained with the same seed on the same 20 billion tokens in the same order, on a rented A100 for US$90.75, it reached a validation loss of 3.105 (perplexity 22.318) and .945 bits per byte on WikiText-2; see the `seedling-124m-llama-deep` release.
 
 ## Part 3: Psychometric AI methods & tools
 
