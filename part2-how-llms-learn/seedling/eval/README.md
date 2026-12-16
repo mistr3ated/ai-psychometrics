@@ -9,6 +9,8 @@ Seedling is a base model, so it is never asked questions in chat form: answers a
 
 ![seedling-124m-llama and six open models](figures/seedling_124m_llama_model_comparison.png)
 
+![seedling-124m-llama-deep and six open models](figures/seedling_124m_llama_deep_model_comparison.png)
+
 | File | What it does |
 |---|---|
 | `seedling_lm.py` | The adapter. Loads a checkpoint with that version's own `load_model` and `load_tokenizer`, passes tokens in, reads the logits back. Works for every Seedling version that keeps this interface |
@@ -17,14 +19,15 @@ Seedling is a base model, so it is never asked questions in chat form: answers a
 | `tasks/make_tasks.py` | Writes our own items and task files into `tasks/easy/` |
 | `maths_analysis.py` | Item-level results for the graded maths: probability on the answer, its rank, distance of the model's pick |
 | `summarise.py` | Reads the scores from `results/` into `results/summary.md` |
-| `book_table.py` | Draws the table in `figures/` from the same scores, for seedling-124m-gpt2 or (`python book_table.py llama`) seedling-124m-llama |
+| `book_table.py` | Draws the table in `figures/` from the same scores, for seedling-124m-gpt2, (`python book_table.py llama`) seedling-124m-llama or (`python book_table.py llama-deep`) seedling-124m-llama-deep |
 | `results/` | `results.json` for every model and test, and `maths_items.csv` for the graded maths |
 
 ```bash
 python3 -m venv --system-site-packages .venv && .venv/bin/pip install -r requirements.txt "lm_eval[hf]==0.4.13"
 bash run_table.sh                     # on a GPU; the six comparison models download from Hugging Face
 CODE=../llama SEEDLING=../llama/runs/small/best.pt LABEL=_llama bash run_table.sh seedling   # seedling-124m-llama
-python summarise.py && python book_table.py && python book_table.py llama
+CODE=../llama-deep SEEDLING=../llama-deep/runs/small/best.pt LABEL=_llama_deep bash run_table.sh seedling   # seedling-124m-llama-deep
+python summarise.py && python book_table.py && python book_table.py llama && python book_table.py llama-deep
 ```
 
 ## The tests
@@ -52,8 +55,9 @@ prime?) was dropped because every model was at chance.
 
 The comparison models were tested on 10 December 2026 (graded maths, WikiText, sequences and next prime on
 12 December; sequences and next prime on CPU in 32-bit precision), seedling-124m-gpt2 on 12 December and
-seedling-124m-llama on 13 and 14 December, with the settings in `run_table.sh`. Both Seedling models took the 0-shot tests
-on the GPU straight after training and the 3-shot tests on a Mac.
+seedling-124m-llama on 13 and 14 December and seedling-124m-llama-deep on 16 December, with the settings in
+`run_table.sh`. seedling-124m-gpt2 and seedling-124m-llama took the 0-shot tests on the GPU straight after training
+and the 3-shot tests on a Mac; seedling-124m-llama-deep took all its tests on the GPU straight after training.
 
 Checked 10 Dec 2026: the adapter's log-likelihood of a 1,024-token text equals Seedling's own cross-entropy
 on the same tokens (−5,668.771 both), and batched and single scoring agree. The per-item files

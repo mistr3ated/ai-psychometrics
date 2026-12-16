@@ -1,6 +1,7 @@
 """A Seedling model against six comparison models on every test, in the book's chart style.
-    python book_table.py          seedling-124m-gpt2
-    python book_table.py llama    seedling-124m-llama
+    python book_table.py               seedling-124m-gpt2
+    python book_table.py llama         seedling-124m-llama
+    python book_table.py llama-deep    seedling-124m-llama-deep
 """
 import sys
 from pathlib import Path
@@ -18,9 +19,10 @@ from summarise import MODELS, TESTS, scores
 DROP = {"9 times table"}   # left out of the book table
 ARCH = sys.argv[1] if len(sys.argv) > 1 else "gpt2"
 NAME = f"seedling-124m-{ARCH}"
-SEEDLING = {"gpt2": "best_mix", "llama": "best_llama"}[ARCH]
+SEEDLING = {"gpt2": "best_mix", "llama": "best_llama", "llama-deep": "best_llama_deep"}[ARCH]
 MODELS = [m for m in MODELS if m[0] == SEEDLING or not m[0].startswith("best_")]
-models = ["Guessing", f"seedling-\n124m-{ARCH}\n124M", "GPT-2\nsmall\n124M", "SmolLM2\n\n135M", "Pythia\n\n160M",
+HEAD = {"llama-deep": "seedling-\n124m-llama-\ndeep 124M"}.get(ARCH, f"seedling-\n124m-{ARCH}\n124M")
+models = ["Guessing", HEAD, "GPT-2\nsmall\n124M", "SmolLM2\n\n135M", "Pythia\n\n160M",
           "GPT-2\nmedium\n355M", "SmolLM2\n\n360M", "Pythia\n\n410M"]
 s_ = scores()
 tests = [(name, g, [round(100 * s_[p][name]) for p, _ in MODELS]) for name, g, kind, *_ in TESTS
@@ -58,4 +60,4 @@ ax.text(0, 1.0, f"{NAME}: 124M parameters, 20B tokens of FineWeb and FineWeb-Edu
         "Maths, sequence and prime tests 3-shot; others 0-shot.\n"
         "First 500 items of LAMBADA, HellaSwag (ActivityNet only), PIQA and ARC-Easy; 50 pairs per BLiMP subtest. "
         "– = no defined guessing rate.", transform=ax.transAxes, fontsize=9.5, color=cs.GREY, va="bottom")
-cs.save(fig, HERE / "figures" / f"seedling_124m_{ARCH}_model_comparison")
+cs.save(fig, HERE / "figures" / f"seedling_124m_{ARCH.replace('-', '_')}_model_comparison")
