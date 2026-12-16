@@ -1,6 +1,6 @@
-# Seedling
+# seedling-124m-gpt2
 
-A small GPT-style language model (12 layers, 12 heads, 768-dimensional embeddings, about 124M parameters) written from the ground up in PyTorch and trained on 20 billion tokens of FineWeb and FineWeb-Edu. It accompanies the chapter *Building an LLM from scratch* on [psychometrics.ai](https://psychometrics.ai/llm-training).
+A small GPT-style language model (12 layers, 12 heads, 768-dimensional embeddings, about 124M parameters) written from the ground up in PyTorch and trained on 20 billion tokens of FineWeb and FineWeb-Edu. It accompanies the Seedling chapter on [psychometrics.ai](https://psychometrics.ai/llm-training).
 
 ## Results
 
