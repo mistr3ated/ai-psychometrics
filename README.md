@@ -67,6 +67,7 @@ The folders follow the six parts of the book. Each one links to the chapter it b
 | Code | What it does | Chapter |
 |---|---|---|
 | [`negative-control`](part6-advanced-topics/negative-control) | Pseudo factor recovery as semantic signal is replaced step by step with noise | [Negative control](https://psychometrics.ai/negative-control) |
+| [`abliteration`](part6-advanced-topics/abliteration) | Removing the conscientiousness direction from a language model and measuring how its responses change | [Abliteration](https://psychometrics.ai/abliteration) |
 | [`encoder-mtmm`](part6-advanced-topics/encoder-mtmm) | Correlated traits, correlated methods CFA on G50 item embeddings from two encoders | [Encoder pseudo-MTMM](https://psychometrics.ai/encoder-mtmm) |
 | [`irt-review`](part6-advanced-topics/irt-review) | Coded papers, venue analysis and model-type chart for the review of IRT in machine learning | [IRT in machine learning](https://psychometrics.ai/irt-in-machine-learning-systematic-review) |
 
