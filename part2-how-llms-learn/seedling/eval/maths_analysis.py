@@ -1,6 +1,6 @@
 # Seedling — item-level results for the graded maths items (python maths_analysis.py results/<folder> ...)
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # For every item, from the saved per-item results of maths_graded_gen and maths_graded_mc:
 #   written       1 if the number the model wrote is the answer

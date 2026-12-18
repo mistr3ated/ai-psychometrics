@@ -1,6 +1,6 @@
 # Seedling — figures of the training run
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 #     python plots.py                  # reads run/, writes figures/
 #     python plots.py --compare 4.6394 # adds a reference line for an earlier model's validation loss

@@ -1,6 +1,6 @@
 # Seedling — optimiser and learning rate schedule
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # See the chapter "How LLMs learn (4 of 4): Optimization". The worked example there takes one plain
 # SGD step; Seedling uses AdamW (Loshchilov & Hutter, 2019), which adapts the step size per parameter.

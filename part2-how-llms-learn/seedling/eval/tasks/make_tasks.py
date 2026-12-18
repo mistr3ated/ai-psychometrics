@@ -1,6 +1,6 @@
 # Seedling — writes our own easy items and their task files (python tasks/make_tasks.py, from eval/)
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # Times tables (2, 5, 10, 9; 1 to 12), each written (exact match) and multiple choice (the 12 multiples
 # of that table as options, chance 1/12); and sequences (counting, by 2s and 10s, days, months, letters),

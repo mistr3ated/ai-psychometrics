@@ -1,6 +1,6 @@
 # Seedling — data and tokenization
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # Downloads OpenWebText, trains a byte-level BPE tokenizer on it, and writes every document as one
 # long stream of token ids (train.bin, val.bin). Run once before training:

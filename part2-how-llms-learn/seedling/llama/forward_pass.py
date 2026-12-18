@@ -1,6 +1,6 @@
 # seedling-124m-llama — the model (forward pass), Llama 3-style
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # seedling-124m-gpt2 (GPT-2 style) with the changes that make up the Llama 3 recipe (Touvron et al., 2023;
 # Grattafiori et al., 2024), each written from its original paper:

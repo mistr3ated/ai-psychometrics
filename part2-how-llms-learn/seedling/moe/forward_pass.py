@@ -1,6 +1,6 @@
 # seedling-326m-a124m-moe — the model (forward pass): seedling-124m-llama with a mixture of experts
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # The one change from seedling-124m-llama: each layer's SwiGLU feed-forward layer is replaced by a sparse mixture of
 # experts (Shazeer et al., 2017; Fedus et al., 2022), laid out as in Mixtral (Jiang et al., 2024). Each layer has

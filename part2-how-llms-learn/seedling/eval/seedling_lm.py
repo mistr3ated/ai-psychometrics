@@ -1,6 +1,6 @@
 # Seedling — adapter for the EleutherAI lm-evaluation-harness
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # Lets the harness give tests to any Seedling model. The adapter never looks inside the model:
 # it loads a checkpoint with that version's own load_model and load_tokenizer, passes tokens in

@@ -1,6 +1,6 @@
 # Seedling — the model (forward pass)
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # A GPT-2 style decoder (Radford et al., 2019). The parts follow the order of the chapter
 # "How LLMs learn (2 of 4): Forward pass": embeddings, LayerNorm, attention, residual,

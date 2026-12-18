@@ -1,6 +1,6 @@
 # Seedling — text generation
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 #     python generation.py --prompt "The sky is"
 #     python generation.py --sweep          # the four page prompts at several temperatures

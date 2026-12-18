@@ -1,6 +1,6 @@
 # seedling-326m-a124m-moe — convert a checkpoint to a Hugging Face Mixtral model
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # The model is a Mixtral (Jiang et al., 2024) in every respect that affects its outputs, so it is saved in the
 # standard MixtralForCausalLM format and loads with AutoModelForCausalLM, and in tools built on it, with no

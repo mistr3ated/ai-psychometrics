@@ -82,4 +82,4 @@ Penedo, G., Kydlíček, H., Ben Allal, L., Lozhkov, A., Mitchell, M., Raffel, C.
 
 ## Licence
 
-Shared under a Creative Commons Attribution-NonCommercial 4.0 International License. Please cite: Guenole, N. (2025). *Psychometrics.ai: AI for Psychological Measurement*. https://psychometrics.ai.
+Shared under a Creative Commons Attribution-NonCommercial 4.0 International License. Please cite: Guenole, N. (2025). *Psychometrics.ai: Transforming Behavioral Science with Machine Learning*. https://psychometrics.ai.

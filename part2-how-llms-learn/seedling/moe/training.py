@@ -1,6 +1,6 @@
 # Seedling — training
 # Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
-# Guenole, N. (2025). Psychometrics.ai: AI for Psychological Measurement. https://psychometrics.ai.
+# Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # Each step: forward pass, cross-entropy loss plus the experts' load-balancing loss, back propagation, AdamW update (see the
 # "How LLMs learn" chapters). Everything needed for the figures is logged to run/:
