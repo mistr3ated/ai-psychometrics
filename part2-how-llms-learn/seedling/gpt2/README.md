@@ -11,8 +11,8 @@ A small GPT-style language model (12 layers, 12 heads, 768-dimensional embedding
 | Training tokens | 20B (76,293 steps of 262,144 tokens) |
 | Best validation loss | 3.150 (perplexity 23.336) on held-out FineWeb + FineWeb-Edu |
 | WikiText-2 bits per byte | .956 (GPT-2 small: .977) |
-| Hardware and time | 1× NVIDIA A100 SXM 80GB, 29.6 h of training |
-| Training cost | US$65.74 |
+| Hardware and time | 1× NVIDIA A100 SXM 80GB, 29.5 h of training |
+| Training cost | US$65.43 |
 
 The log time (34.41 h, US$76.38) also counts validation checks and text samples. The run was resumed once from a
 checkpoint, without repeating any step. Settings follow GPT-3 Small (Brown et al., 2020, Table 2.1); seed 1974.
