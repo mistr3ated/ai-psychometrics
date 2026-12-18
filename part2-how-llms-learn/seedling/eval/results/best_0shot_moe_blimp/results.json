@@ -26,42 +26,42 @@
       "alias": "blimp_animate_subject_passive",
       "sample_len": 50,
       "acc,none": 0.84,
-      "acc_stderr,none": 0.05237229365663817
+      "acc_stderr,none": 0.052372293656638154
     },
     "blimp_animate_subject_trans": {
       "name": "blimp_animate_subject_trans",
       "alias": "blimp_animate_subject_trans",
       "sample_len": 50,
-      "acc,none": 0.92,
-      "acc_stderr,none": 0.03875617133214439
+      "acc,none": 0.9,
+      "acc_stderr,none": 0.04285714285714285
     },
     "blimp_causative": {
       "name": "blimp_causative",
       "alias": "blimp_causative",
       "sample_len": 50,
-      "acc,none": 0.7,
-      "acc_stderr,none": 0.06546536707079771
+      "acc,none": 0.68,
+      "acc_stderr,none": 0.06663945022680344
     },
     "blimp_complex_NP_island": {
       "name": "blimp_complex_NP_island",
       "alias": "blimp_complex_NP_island",
       "sample_len": 50,
-      "acc,none": 0.66,
-      "acc_stderr,none": 0.0676726816132972
+      "acc,none": 0.64,
+      "acc_stderr,none": 0.06857142857142856
     },
     "blimp_coordinate_structure_constraint_complex_left_branch": {
       "name": "blimp_coordinate_structure_constraint_complex_left_branch",
       "alias": "blimp_coordinate_structure_constraint_complex_left_branch",
       "sample_len": 50,
       "acc,none": 0.8,
-      "acc_stderr,none": 0.057142857142857134
+      "acc_stderr,none": 0.05714285714285715
     },
     "blimp_coordinate_structure_constraint_object_extraction": {
       "name": "blimp_coordinate_structure_constraint_object_extraction",
       "alias": "blimp_coordinate_structure_constraint_object_extraction",
       "sample_len": 50,
       "acc,none": 0.82,
-      "acc_stderr,none": 0.0548839220351387
+      "acc_stderr,none": 0.05488392203513869
     },
     "blimp_determiner_noun_agreement_1": {
       "name": "blimp_determiner_noun_agreement_1",
@@ -75,91 +75,91 @@
       "alias": "blimp_determiner_noun_agreement_2",
       "sample_len": 50,
       "acc,none": 0.96,
-      "acc_stderr,none": 0.027994168488950606
+      "acc_stderr,none": 0.027994168488950623
     },
     "blimp_determiner_noun_agreement_irregular_1": {
       "name": "blimp_determiner_noun_agreement_irregular_1",
       "alias": "blimp_determiner_noun_agreement_irregular_1",
       "sample_len": 50,
       "acc,none": 0.96,
-      "acc_stderr,none": 0.027994168488950606
+      "acc_stderr,none": 0.02799416848895062
     },
     "blimp_determiner_noun_agreement_irregular_2": {
       "name": "blimp_determiner_noun_agreement_irregular_2",
       "alias": "blimp_determiner_noun_agreement_irregular_2",
       "sample_len": 50,
       "acc,none": 0.94,
-      "acc_stderr,none": 0.033926691677251195
+      "acc_stderr,none": 0.0339266916772512
     },
     "blimp_determiner_noun_agreement_with_adj_2": {
       "name": "blimp_determiner_noun_agreement_with_adj_2",
       "alias": "blimp_determiner_noun_agreement_with_adj_2",
       "sample_len": 50,
       "acc,none": 0.86,
-      "acc_stderr,none": 0.0495695759225642
+      "acc_stderr,none": 0.04956957592256416
     },
     "blimp_determiner_noun_agreement_with_adj_irregular_1": {
       "name": "blimp_determiner_noun_agreement_with_adj_irregular_1",
       "alias": "blimp_determiner_noun_agreement_with_adj_irregular_1",
       "sample_len": 50,
       "acc,none": 0.96,
-      "acc_stderr,none": 0.027994168488950606
+      "acc_stderr,none": 0.02799416848895062
     },
     "blimp_determiner_noun_agreement_with_adj_irregular_2": {
       "name": "blimp_determiner_noun_agreement_with_adj_irregular_2",
       "alias": "blimp_determiner_noun_agreement_with_adj_irregular_2",
       "sample_len": 50,
       "acc,none": 0.94,
-      "acc_stderr,none": 0.033926691677251195
+      "acc_stderr,none": 0.0339266916772512
     },
     "blimp_determiner_noun_agreement_with_adjective_1": {
       "name": "blimp_determiner_noun_agreement_with_adjective_1",
       "alias": "blimp_determiner_noun_agreement_with_adjective_1",
       "sample_len": 50,
       "acc,none": 0.94,
-      "acc_stderr,none": 0.033926691677251195
+      "acc_stderr,none": 0.0339266916772512
     },
     "blimp_distractor_agreement_relational_noun": {
       "name": "blimp_distractor_agreement_relational_noun",
       "alias": "blimp_distractor_agreement_relational_noun",
       "sample_len": 50,
-      "acc,none": 0.86,
-      "acc_stderr,none": 0.0495695759225642
+      "acc,none": 0.84,
+      "acc_stderr,none": 0.052372293656638154
     },
     "blimp_distractor_agreement_relative_clause": {
       "name": "blimp_distractor_agreement_relative_clause",
       "alias": "blimp_distractor_agreement_relative_clause",
       "sample_len": 50,
       "acc,none": 0.74,
-      "acc_stderr,none": 0.06266203485560373
+      "acc_stderr,none": 0.06266203485560375
     },
     "blimp_drop_argument": {
       "name": "blimp_drop_argument",
       "alias": "blimp_drop_argument",
       "sample_len": 50,
-      "acc,none": 0.86,
-      "acc_stderr,none": 0.0495695759225642
+      "acc,none": 0.84,
+      "acc_stderr,none": 0.05237229365663815
     },
     "blimp_ellipsis_n_bar_1": {
       "name": "blimp_ellipsis_n_bar_1",
       "alias": "blimp_ellipsis_n_bar_1",
       "sample_len": 50,
       "acc,none": 0.82,
-      "acc_stderr,none": 0.0548839220351387
+      "acc_stderr,none": 0.05488392203513869
     },
     "blimp_ellipsis_n_bar_2": {
       "name": "blimp_ellipsis_n_bar_2",
       "alias": "blimp_ellipsis_n_bar_2",
       "sample_len": 50,
       "acc,none": 0.9,
-      "acc_stderr,none": 0.04285714285714286
+      "acc_stderr,none": 0.04285714285714285
     },
     "blimp_existential_there_object_raising": {
       "name": "blimp_existential_there_object_raising",
       "alias": "blimp_existential_there_object_raising",
       "sample_len": 50,
       "acc,none": 0.74,
-      "acc_stderr,none": 0.06266203485560373
+      "acc_stderr,none": 0.06266203485560372
     },
     "blimp_existential_there_quantifiers_1": {
       "name": "blimp_existential_there_quantifiers_1",
@@ -180,21 +180,21 @@
       "alias": "blimp_existential_there_subject_raising",
       "sample_len": 50,
       "acc,none": 0.84,
-      "acc_stderr,none": 0.05237229365663817
+      "acc_stderr,none": 0.05237229365663815
     },
     "blimp_expletive_it_object_raising": {
       "name": "blimp_expletive_it_object_raising",
       "alias": "blimp_expletive_it_object_raising",
       "sample_len": 50,
       "acc,none": 0.66,
-      "acc_stderr,none": 0.0676726816132972
+      "acc_stderr,none": 0.06767268161329722
     },
     "blimp_inchoative": {
       "name": "blimp_inchoative",
       "alias": "blimp_inchoative",
       "sample_len": 50,
       "acc,none": 0.6,
-      "acc_stderr,none": 0.06998542122237651
+      "acc_stderr,none": 0.06998542122237653
     },
     "blimp_intransitive": {
       "name": "blimp_intransitive",
@@ -208,14 +208,14 @@
       "alias": "blimp_irregular_past_participle_adjectives",
       "sample_len": 50,
       "acc,none": 0.98,
-      "acc_stderr,none": 0.02
+      "acc_stderr,none": 0.01999999999999998
     },
     "blimp_irregular_past_participle_verbs": {
       "name": "blimp_irregular_past_participle_verbs",
       "alias": "blimp_irregular_past_participle_verbs",
       "sample_len": 50,
       "acc,none": 0.96,
-      "acc_stderr,none": 0.027994168488950606
+      "acc_stderr,none": 0.027994168488950612
     },
     "blimp_irregular_plural_subject_verb_agreement_1": {
       "name": "blimp_irregular_plural_subject_verb_agreement_1",
@@ -229,63 +229,63 @@
       "alias": "blimp_irregular_plural_subject_verb_agreement_2",
       "sample_len": 50,
       "acc,none": 0.96,
-      "acc_stderr,none": 0.027994168488950606
+      "acc_stderr,none": 0.02799416848895062
     },
     "blimp_left_branch_island_echo_question": {
       "name": "blimp_left_branch_island_echo_question",
       "alias": "blimp_left_branch_island_echo_question",
       "sample_len": 50,
       "acc,none": 0.4,
-      "acc_stderr,none": 0.06998542122237651
+      "acc_stderr,none": 0.06998542122237653
     },
     "blimp_left_branch_island_simple_question": {
       "name": "blimp_left_branch_island_simple_question",
       "alias": "blimp_left_branch_island_simple_question",
       "sample_len": 50,
       "acc,none": 0.76,
-      "acc_stderr,none": 0.0610118757258932
+      "acc_stderr,none": 0.06101187572589322
     },
     "blimp_matrix_question_npi_licensor_present": {
       "name": "blimp_matrix_question_npi_licensor_present",
       "alias": "blimp_matrix_question_npi_licensor_present",
       "sample_len": 50,
       "acc,none": 0.62,
-      "acc_stderr,none": 0.06934092056863769
+      "acc_stderr,none": 0.06934092056863767
     },
     "blimp_npi_present_1": {
       "name": "blimp_npi_present_1",
       "alias": "blimp_npi_present_1",
       "sample_len": 50,
       "acc,none": 0.62,
-      "acc_stderr,none": 0.06934092056863769
+      "acc_stderr,none": 0.06934092056863768
     },
     "blimp_npi_present_2": {
       "name": "blimp_npi_present_2",
       "alias": "blimp_npi_present_2",
       "sample_len": 50,
       "acc,none": 0.78,
-      "acc_stderr,none": 0.059178043363451366
+      "acc_stderr,none": 0.05917804336345135
     },
     "blimp_only_npi_licensor_present": {
       "name": "blimp_only_npi_licensor_present",
       "alias": "blimp_only_npi_licensor_present",
       "sample_len": 50,
-      "acc,none": 0.84,
-      "acc_stderr,none": 0.05237229365663817
+      "acc,none": 0.82,
+      "acc_stderr,none": 0.05488392203513869
     },
     "blimp_only_npi_scope": {
       "name": "blimp_only_npi_scope",
       "alias": "blimp_only_npi_scope",
       "sample_len": 50,
       "acc,none": 0.76,
-      "acc_stderr,none": 0.0610118757258932
+      "acc_stderr,none": 0.06101187572589323
     },
     "blimp_passive_1": {
       "name": "blimp_passive_1",
       "alias": "blimp_passive_1",
       "sample_len": 50,
       "acc,none": 0.84,
-      "acc_stderr,none": 0.05237229365663817
+      "acc_stderr,none": 0.052372293656638154
     },
     "blimp_passive_2": {
       "name": "blimp_passive_2",
@@ -299,7 +299,7 @@
       "alias": "blimp_principle_A_c_command",
       "sample_len": 50,
       "acc,none": 0.74,
-      "acc_stderr,none": 0.06266203485560373
+      "acc_stderr,none": 0.06266203485560375
     },
     "blimp_principle_A_case_1": {
       "name": "blimp_principle_A_case_1",
@@ -313,14 +313,14 @@
       "alias": "blimp_principle_A_case_2",
       "sample_len": 50,
       "acc,none": 0.96,
-      "acc_stderr,none": 0.027994168488950606
+      "acc_stderr,none": 0.02799416848895062
     },
     "blimp_principle_A_domain_1": {
       "name": "blimp_principle_A_domain_1",
       "alias": "blimp_principle_A_domain_1",
       "sample_len": 50,
       "acc,none": 0.98,
-      "acc_stderr,none": 0.02
+      "acc_stderr,none": 0.019999999999999993
     },
     "blimp_principle_A_domain_2": {
       "name": "blimp_principle_A_domain_2",
@@ -333,8 +333,8 @@
       "name": "blimp_principle_A_domain_3",
       "alias": "blimp_principle_A_domain_3",
       "sample_len": 50,
-      "acc,none": 0.74,
-      "acc_stderr,none": 0.06266203485560373
+      "acc,none": 0.72,
+      "acc_stderr,none": 0.06414269805898185
     },
     "blimp_principle_A_reconstruction": {
       "name": "blimp_principle_A_reconstruction",
@@ -348,14 +348,14 @@
       "alias": "blimp_regular_plural_subject_verb_agreement_1",
       "sample_len": 50,
       "acc,none": 0.96,
-      "acc_stderr,none": 0.027994168488950606
+      "acc_stderr,none": 0.027994168488950623
     },
     "blimp_regular_plural_subject_verb_agreement_2": {
       "name": "blimp_regular_plural_subject_verb_agreement_2",
       "alias": "blimp_regular_plural_subject_verb_agreement_2",
       "sample_len": 50,
       "acc,none": 0.9,
-      "acc_stderr,none": 0.04285714285714286
+      "acc_stderr,none": 0.042857142857142816
     },
     "blimp_sentential_negation_npi_licensor_present": {
       "name": "blimp_sentential_negation_npi_licensor_present",
@@ -375,78 +375,78 @@
       "name": "blimp_sentential_subject_island",
       "alias": "blimp_sentential_subject_island",
       "sample_len": 50,
-      "acc,none": 0.16,
-      "acc_stderr,none": 0.05237229365663817
+      "acc,none": 0.2,
+      "acc_stderr,none": 0.057142857142857155
     },
     "blimp_superlative_quantifiers_1": {
       "name": "blimp_superlative_quantifiers_1",
       "alias": "blimp_superlative_quantifiers_1",
       "sample_len": 50,
       "acc,none": 0.8,
-      "acc_stderr,none": 0.057142857142857134
+      "acc_stderr,none": 0.057142857142857155
     },
     "blimp_superlative_quantifiers_2": {
       "name": "blimp_superlative_quantifiers_2",
       "alias": "blimp_superlative_quantifiers_2",
       "sample_len": 50,
       "acc,none": 0.88,
-      "acc_stderr,none": 0.04642307659791978
+      "acc_stderr,none": 0.046423076597919784
     },
     "blimp_tough_vs_raising_1": {
       "name": "blimp_tough_vs_raising_1",
       "alias": "blimp_tough_vs_raising_1",
       "sample_len": 50,
       "acc,none": 0.68,
-      "acc_stderr,none": 0.06663945022680344
+      "acc_stderr,none": 0.06663945022680343
     },
     "blimp_tough_vs_raising_2": {
       "name": "blimp_tough_vs_raising_2",
       "alias": "blimp_tough_vs_raising_2",
       "sample_len": 50,
-      "acc,none": 0.78,
-      "acc_stderr,none": 0.059178043363451366
+      "acc,none": 0.8,
+      "acc_stderr,none": 0.05714285714285716
     },
     "blimp_transitive": {
       "name": "blimp_transitive",
       "alias": "blimp_transitive",
       "sample_len": 50,
       "acc,none": 0.78,
-      "acc_stderr,none": 0.059178043363451366
+      "acc_stderr,none": 0.05917804336345136
     },
     "blimp_wh_island": {
       "name": "blimp_wh_island",
       "alias": "blimp_wh_island",
       "sample_len": 50,
       "acc,none": 0.84,
-      "acc_stderr,none": 0.05237229365663817
+      "acc_stderr,none": 0.052372293656638154
     },
     "blimp_wh_questions_object_gap": {
       "name": "blimp_wh_questions_object_gap",
       "alias": "blimp_wh_questions_object_gap",
       "sample_len": 50,
       "acc,none": 0.82,
-      "acc_stderr,none": 0.0548839220351387
+      "acc_stderr,none": 0.05488392203513869
     },
     "blimp_wh_questions_subject_gap": {
       "name": "blimp_wh_questions_subject_gap",
       "alias": "blimp_wh_questions_subject_gap",
       "sample_len": 50,
       "acc,none": 0.94,
-      "acc_stderr,none": 0.033926691677251195
+      "acc_stderr,none": 0.0339266916772512
     },
     "blimp_wh_questions_subject_gap_long_distance": {
       "name": "blimp_wh_questions_subject_gap_long_distance",
       "alias": "blimp_wh_questions_subject_gap_long_distance",
       "sample_len": 50,
-      "acc,none": 0.92,
-      "acc_stderr,none": 0.03875617133214439
+      "acc,none": 0.9,
+      "acc_stderr,none": 0.04285714285714283
     },
     "blimp_wh_vs_that_no_gap": {
       "name": "blimp_wh_vs_that_no_gap",
       "alias": "blimp_wh_vs_that_no_gap",
       "sample_len": 50,
       "acc,none": 0.98,
-      "acc_stderr,none": 0.02
+      "acc_stderr,none": 0.019999999999999987
     },
     "blimp_wh_vs_that_no_gap_long_distance": {
       "name": "blimp_wh_vs_that_no_gap_long_distance",
@@ -473,8 +473,8 @@
       "alias": "blimp",
       "name": "blimp",
       "sample_len": 3350,
-      "acc,none": 0.8080597014925374,
-      "acc_stderr,none": 0.0059988648429199955,
+      "acc,none": 0.8065671641791046,
+      "acc_stderr,none": 0.0060407040205657766,
       "sample_count": {
         "acc,none": 3350
       }
@@ -485,8 +485,8 @@
       "alias": "blimp",
       "name": "blimp",
       "sample_len": 3350,
-      "acc,none": 0.8080597014925374,
-      "acc_stderr,none": 0.0059988648429199955,
+      "acc,none": 0.8065671641791046,
+      "acc_stderr,none": 0.0060407040205657766,
       "sample_count": {
         "acc,none": 3350
       }
@@ -603,7 +603,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/adjunct_island.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/adjunct_island.yaml"
       }
     },
     "blimp_anaphor_gender_agreement": {
@@ -645,7 +645,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/anaphor_gender_agreement.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/anaphor_gender_agreement.yaml"
       }
     },
     "blimp_anaphor_number_agreement": {
@@ -687,7 +687,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/anaphor_number_agreement.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/anaphor_number_agreement.yaml"
       }
     },
     "blimp_animate_subject_passive": {
@@ -729,7 +729,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/animate_subject_passive.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/animate_subject_passive.yaml"
       }
     },
     "blimp_animate_subject_trans": {
@@ -771,7 +771,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/animate_subject_trans.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/animate_subject_trans.yaml"
       }
     },
     "blimp_causative": {
@@ -813,7 +813,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/causative.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/causative.yaml"
       }
     },
     "blimp_complex_NP_island": {
@@ -855,7 +855,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/complex_NP_island.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/complex_NP_island.yaml"
       }
     },
     "blimp_coordinate_structure_constraint_complex_left_branch": {
@@ -897,7 +897,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/coordinate_structure_constraint_complex_left_branch.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/coordinate_structure_constraint_complex_left_branch.yaml"
       }
     },
     "blimp_coordinate_structure_constraint_object_extraction": {
@@ -939,7 +939,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/coordinate_structure_constraint_object_extraction.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/coordinate_structure_constraint_object_extraction.yaml"
       }
     },
     "blimp_determiner_noun_agreement_1": {
@@ -981,7 +981,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/determiner_noun_agreement_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/determiner_noun_agreement_1.yaml"
       }
     },
     "blimp_determiner_noun_agreement_2": {
@@ -1023,7 +1023,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/determiner_noun_agreement_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/determiner_noun_agreement_2.yaml"
       }
     },
     "blimp_determiner_noun_agreement_irregular_1": {
@@ -1065,7 +1065,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/determiner_noun_agreement_irregular_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/determiner_noun_agreement_irregular_1.yaml"
       }
     },
     "blimp_determiner_noun_agreement_irregular_2": {
@@ -1107,7 +1107,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/determiner_noun_agreement_irregular_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/determiner_noun_agreement_irregular_2.yaml"
       }
     },
     "blimp_determiner_noun_agreement_with_adj_2": {
@@ -1149,7 +1149,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/determiner_noun_agreement_with_adj_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/determiner_noun_agreement_with_adj_2.yaml"
       }
     },
     "blimp_determiner_noun_agreement_with_adj_irregular_1": {
@@ -1191,7 +1191,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/determiner_noun_agreement_with_adj_irregular_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/determiner_noun_agreement_with_adj_irregular_1.yaml"
       }
     },
     "blimp_determiner_noun_agreement_with_adj_irregular_2": {
@@ -1233,7 +1233,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/determiner_noun_agreement_with_adj_irregular_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/determiner_noun_agreement_with_adj_irregular_2.yaml"
       }
     },
     "blimp_determiner_noun_agreement_with_adjective_1": {
@@ -1275,7 +1275,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/determiner_noun_agreement_with_adjective_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/determiner_noun_agreement_with_adjective_1.yaml"
       }
     },
     "blimp_distractor_agreement_relational_noun": {
@@ -1317,7 +1317,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/distractor_agreement_relational_noun.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/distractor_agreement_relational_noun.yaml"
       }
     },
     "blimp_distractor_agreement_relative_clause": {
@@ -1359,7 +1359,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/distractor_agreement_relative_clause.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/distractor_agreement_relative_clause.yaml"
       }
     },
     "blimp_drop_argument": {
@@ -1401,7 +1401,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/drop_argument.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/drop_argument.yaml"
       }
     },
     "blimp_ellipsis_n_bar_1": {
@@ -1443,7 +1443,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/ellipsis_n_bar_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/ellipsis_n_bar_1.yaml"
       }
     },
     "blimp_ellipsis_n_bar_2": {
@@ -1485,7 +1485,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/ellipsis_n_bar_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/ellipsis_n_bar_2.yaml"
       }
     },
     "blimp_existential_there_object_raising": {
@@ -1527,7 +1527,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/existential_there_object_raising.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/existential_there_object_raising.yaml"
       }
     },
     "blimp_existential_there_quantifiers_1": {
@@ -1569,7 +1569,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/existential_there_quantifiers_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/existential_there_quantifiers_1.yaml"
       }
     },
     "blimp_existential_there_quantifiers_2": {
@@ -1611,7 +1611,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/existential_there_quantifiers_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/existential_there_quantifiers_2.yaml"
       }
     },
     "blimp_existential_there_subject_raising": {
@@ -1653,7 +1653,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/existential_there_subject_raising.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/existential_there_subject_raising.yaml"
       }
     },
     "blimp_expletive_it_object_raising": {
@@ -1695,7 +1695,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/expletive_it_object_raising.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/expletive_it_object_raising.yaml"
       }
     },
     "blimp_inchoative": {
@@ -1737,7 +1737,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/inchoative.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/inchoative.yaml"
       }
     },
     "blimp_intransitive": {
@@ -1779,7 +1779,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/intransitive.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/intransitive.yaml"
       }
     },
     "blimp_irregular_past_participle_adjectives": {
@@ -1821,7 +1821,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/irregular_past_participle_adjectives.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/irregular_past_participle_adjectives.yaml"
       }
     },
     "blimp_irregular_past_participle_verbs": {
@@ -1863,7 +1863,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/irregular_past_participle_verbs.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/irregular_past_participle_verbs.yaml"
       }
     },
     "blimp_irregular_plural_subject_verb_agreement_1": {
@@ -1905,7 +1905,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/irregular_plural_subject_verb_agreement_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/irregular_plural_subject_verb_agreement_1.yaml"
       }
     },
     "blimp_irregular_plural_subject_verb_agreement_2": {
@@ -1947,7 +1947,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/irregular_plural_subject_verb_agreement_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/irregular_plural_subject_verb_agreement_2.yaml"
       }
     },
     "blimp_left_branch_island_echo_question": {
@@ -1989,7 +1989,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/left_branch_island_echo_question.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/left_branch_island_echo_question.yaml"
       }
     },
     "blimp_left_branch_island_simple_question": {
@@ -2031,7 +2031,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/left_branch_island_simple_question.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/left_branch_island_simple_question.yaml"
       }
     },
     "blimp_matrix_question_npi_licensor_present": {
@@ -2073,7 +2073,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/matrix_question_npi_licensor_present.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/matrix_question_npi_licensor_present.yaml"
       }
     },
     "blimp_npi_present_1": {
@@ -2115,7 +2115,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/npi_present_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/npi_present_1.yaml"
       }
     },
     "blimp_npi_present_2": {
@@ -2157,7 +2157,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/npi_present_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/npi_present_2.yaml"
       }
     },
     "blimp_only_npi_licensor_present": {
@@ -2199,7 +2199,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/only_npi_licensor_present.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/only_npi_licensor_present.yaml"
       }
     },
     "blimp_only_npi_scope": {
@@ -2241,7 +2241,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/only_npi_scope.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/only_npi_scope.yaml"
       }
     },
     "blimp_passive_1": {
@@ -2283,7 +2283,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/passive_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/passive_1.yaml"
       }
     },
     "blimp_passive_2": {
@@ -2325,7 +2325,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/passive_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/passive_2.yaml"
       }
     },
     "blimp_principle_A_c_command": {
@@ -2367,7 +2367,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/principle_A_c_command.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/principle_A_c_command.yaml"
       }
     },
     "blimp_principle_A_case_1": {
@@ -2409,7 +2409,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/principle_A_case_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/principle_A_case_1.yaml"
       }
     },
     "blimp_principle_A_case_2": {
@@ -2451,7 +2451,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/principle_A_case_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/principle_A_case_2.yaml"
       }
     },
     "blimp_principle_A_domain_1": {
@@ -2493,7 +2493,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/principle_A_domain_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/principle_A_domain_1.yaml"
       }
     },
     "blimp_principle_A_domain_2": {
@@ -2535,7 +2535,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/principle_A_domain_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/principle_A_domain_2.yaml"
       }
     },
     "blimp_principle_A_domain_3": {
@@ -2577,7 +2577,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/principle_A_domain_3.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/principle_A_domain_3.yaml"
       }
     },
     "blimp_principle_A_reconstruction": {
@@ -2619,7 +2619,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/principle_A_reconstruction.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/principle_A_reconstruction.yaml"
       }
     },
     "blimp_regular_plural_subject_verb_agreement_1": {
@@ -2661,7 +2661,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/regular_plural_subject_verb_agreement_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/regular_plural_subject_verb_agreement_1.yaml"
       }
     },
     "blimp_regular_plural_subject_verb_agreement_2": {
@@ -2703,7 +2703,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/regular_plural_subject_verb_agreement_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/regular_plural_subject_verb_agreement_2.yaml"
       }
     },
     "blimp_sentential_negation_npi_licensor_present": {
@@ -2745,7 +2745,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/sentential_negation_npi_licensor_present.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/sentential_negation_npi_licensor_present.yaml"
       }
     },
     "blimp_sentential_negation_npi_scope": {
@@ -2787,7 +2787,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/sentential_negation_npi_scope.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/sentential_negation_npi_scope.yaml"
       }
     },
     "blimp_sentential_subject_island": {
@@ -2829,7 +2829,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/sentential_subject_island.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/sentential_subject_island.yaml"
       }
     },
     "blimp_superlative_quantifiers_1": {
@@ -2871,7 +2871,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/superlative_quantifiers_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/superlative_quantifiers_1.yaml"
       }
     },
     "blimp_superlative_quantifiers_2": {
@@ -2913,7 +2913,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/superlative_quantifiers_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/superlative_quantifiers_2.yaml"
       }
     },
     "blimp_tough_vs_raising_1": {
@@ -2955,7 +2955,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/tough_vs_raising_1.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/tough_vs_raising_1.yaml"
       }
     },
     "blimp_tough_vs_raising_2": {
@@ -2997,7 +2997,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/tough_vs_raising_2.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/tough_vs_raising_2.yaml"
       }
     },
     "blimp_transitive": {
@@ -3039,7 +3039,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/transitive.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/transitive.yaml"
       }
     },
     "blimp_wh_island": {
@@ -3081,7 +3081,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/wh_island.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/wh_island.yaml"
       }
     },
     "blimp_wh_questions_object_gap": {
@@ -3123,7 +3123,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/wh_questions_object_gap.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/wh_questions_object_gap.yaml"
       }
     },
     "blimp_wh_questions_subject_gap": {
@@ -3165,7 +3165,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/wh_questions_subject_gap.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/wh_questions_subject_gap.yaml"
       }
     },
     "blimp_wh_questions_subject_gap_long_distance": {
@@ -3207,7 +3207,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/wh_questions_subject_gap_long_distance.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/wh_questions_subject_gap_long_distance.yaml"
       }
     },
     "blimp_wh_vs_that_no_gap": {
@@ -3249,7 +3249,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/wh_vs_that_no_gap.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/wh_vs_that_no_gap.yaml"
       }
     },
     "blimp_wh_vs_that_no_gap_long_distance": {
@@ -3291,7 +3291,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/wh_vs_that_no_gap_long_distance.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/wh_vs_that_no_gap_long_distance.yaml"
       }
     },
     "blimp_wh_vs_that_with_gap": {
@@ -3333,7 +3333,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/wh_vs_that_with_gap.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/wh_vs_that_with_gap.yaml"
       }
     },
     "blimp_wh_vs_that_with_gap_long_distance": {
@@ -3375,7 +3375,7 @@
       "doc_to_decontamination_query": "{{sentence_good}} {{sentence_bad}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/blimp/wh_vs_that_with_gap_long_distance.yaml"
+        "config_source": "site-packages/lm_eval/tasks/blimp/wh_vs_that_with_gap_long_distance.yaml"
       }
     }
   },
@@ -4011,9 +4011,9 @@
     "fewshot_seed": 1974
   },
   "git_hash": null,
-  "date": 1797526406.0480034,
-  "pretty_env_info": "PyTorch version: 2.8.0+cu129\nIs debug build: False\nCUDA used to build PyTorch: 12.9\nROCM used to build PyTorch: N/A\n\nOS: Ubuntu 24.04.5 LTS (x86_64)\nGCC version: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nClang version: Could not collect\nCMake version: version 3.28.3\nLibc version: glibc-2.39\n\nPython version: 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0] (64-bit runtime)\nPython platform: Linux-6.8.0-149-generic-x86_64-with-glibc2.39\nIs CUDA available: True\nCUDA runtime version: Could not collect\nCUDA_MODULE_LOADING set to: LAZY\nGPU models and configuration: GPU 0: NVIDIA H100 80GB HBM3\nNvidia driver version: 595.112.07\ncuDNN version: Probably one of the following:\n/usr/lib/x86_64-linux-gnu/libcudnn.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_adv.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_cnn.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_precompiled.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_runtime_compiled.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_graph.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_heuristic.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_ops.so.9.20.0\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: True\n\nCPU:\nArchitecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 57 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  208\nOn-line CPU(s) list:                     0-207\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) Platinum 8470\nCPU family:                              6\nModel:                                   143\nThread(s) per core:                      2\nCore(s) per socket:                      52\nSocket(s):                               2\nStepping:                                8\nCPU(s) scaling MHz:                      29%\nCPU max MHz:                             3800.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                4000.00\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cat_l2 cdp_l3 intel_ppin cdp_l2 ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local split_lock_detect user_shstk avx_vnni avx512_bf16 wbnoinvd dtherm ida arat pln pts vnmi avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq la57 rdpid bus_lock_detect cldemote movdiri movdir64b enqcmd fsrm md_clear serialize tsxldtrk pconfig arch_lbr ibt amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities ibpb_exit_to_user\nVirtualization:                          VT-x\nL1d cache:                               4.9 MiB (104 instances)\nL1i cache:                               3.3 MiB (104 instances)\nL2 cache:                                208 MiB (104 instances)\nL3 cache:                                210 MiB (2 instances)\nNUMA node(s):                            2\nNUMA node0 CPU(s):                       0-51,104-155\nNUMA node1 CPU(s):                       52-103,156-207\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n\nVersions of relevant libraries:\n[pip3] numpy==2.5.4\n[pip3] nvidia-cublas-cu12==12.9.1.4\n[pip3] nvidia-cuda-cupti-cu12==12.9.79\n[pip3] nvidia-cuda-nvrtc-cu12==12.9.86\n[pip3] nvidia-cuda-runtime-cu12==12.9.79\n[pip3] nvidia-cudnn-cu12==9.10.2.21\n[pip3] nvidia-cufft-cu12==11.4.1.4\n[pip3] nvidia-curand-cu12==10.3.10.19\n[pip3] nvidia-cusolver-cu12==11.7.5.82\n[pip3] nvidia-cusparse-cu12==12.5.10.65\n[pip3] nvidia-cusparselt-cu12==0.7.1\n[pip3] nvidia-nccl-cu12==2.27.3\n[pip3] nvidia-nvjitlink-cu12==12.9.86\n[pip3] nvidia-nvtx-cu12==12.9.79\n[pip3] torch==2.8.0+cu129\n[pip3] torchaudio==2.8.0+cu129\n[pip3] torchvision==0.23.0+cu129\n[pip3] triton==3.4.0\n[conda] Could not collect",
-  "transformers_version": "5.27.1",
+  "date": 1797611975.447525,
+  "pretty_env_info": "PyTorch version: 2.9.0\nIs debug build: False\nCUDA used to build PyTorch: None\nROCM used to build PyTorch: N/A\n\nOS: macOS 26.6.2 (arm64)\nGCC version: Could not collect\nClang version: 17.0.0 (clang-1700.0.13.3)\nCMake version: Could not collect\nLibc version: N/A\n\nPython version: 3.11.8 | packaged by conda-forge | (main, Feb 16 2024, 20:49:36) [Clang 16.0.6 ] (64-bit runtime)\nPython platform: macOS-26.6.2-arm64-arm-64bit\nIs CUDA available: False\nCUDA runtime version: No CUDA\nCUDA_MODULE_LOADING set to: N/A\nGPU models and configuration: No CUDA\nNvidia driver version: No CUDA\ncuDNN version: No CUDA\nIs XPU available: False\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: True\n\nCPU:\nApple M1 Pro\n\nVersions of relevant libraries:\n[pip3] flake8==6.0.0\n[pip3] mypy==1.18.2\n[pip3] mypy-extensions==1.0.0\n[pip3] numpy==2.4.6\n[pip3] numpydoc==1.5.0\n[pip3] optree==0.19.1\n[pip3] torch==2.9.0\n[pip3] torchaudio==2.9.0\n[pip3] torchvision==0.24.0\n[conda] numpy                     1.26.4                   pypi_0    pypi\n[conda] numpy-base                1.26.4          py311hfbfe69c_0  \n[conda] numpydoc                  1.5.0           py311hca03da5_0  \n[conda] optree                    0.19.1                   pypi_0    pypi\n[conda] tbb                       2021.8.0             h48ca7d4_0  \n[conda] torch                     2.9.0                    pypi_0    pypi\n[conda] torchaudio                2.9.0                    pypi_0    pypi\n[conda] torchvision               0.24.0                   pypi_0    pypi",
+  "transformers_version": "5.12.0",
   "lm_eval_version": "0.4.13",
   "upper_git_hash": null
 }

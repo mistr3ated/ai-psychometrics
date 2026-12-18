@@ -86,8 +86,8 @@ python convert_to_hf.py --checkpoint runs/small/best.pt --out hf/seedling-326m-a
 On a rented GPU with the token stream already built, `bash cloud_run_moe.sh 4.42` checks that the stream matches
 seedling-124m-gpt2's, then trains, draws the figures, converts the model and runs the tests in the background (4.42
 is the hourly price, used for the cost figure). If training stops, `python training.py --size small --resume`
-continues from the last checkpoint. On an H100 the experts run as one grouped matrix multiplication; on other GPUs
-they run padded to the same number of tokens per expert, which is the same calculation, more slowly.
+continues from the last checkpoint. On an H100 the experts run as one grouped matrix multiplication in bfloat16; on other GPUs
+they run padded to the same number of tokens per expert, in 32-bit precision, more slowly.
 
 ## References
 

@@ -4,37 +4,37 @@
       "name": "lambada_openai",
       "alias": "lambada_openai",
       "sample_len": 500,
-      "perplexity,none": 27.43638305261182,
-      "perplexity_stderr,none": 3.3714120693637666,
+      "perplexity,none": 27.460056185598276,
+      "perplexity_stderr,none": 3.374285905481563,
       "acc,none": 0.376,
-      "acc_stderr,none": 0.02168382753928621
+      "acc_stderr,none": 0.021683827539286115
     },
     "hellaswag": {
       "name": "hellaswag",
       "alias": "hellaswag",
       "sample_len": 500,
       "acc,none": 0.38,
-      "acc_stderr,none": 0.021728881438701678,
-      "acc_norm,none": 0.444,
-      "acc_norm_stderr,none": 0.022242244375731048
+      "acc_stderr,none": 0.02172888143870171,
+      "acc_norm,none": 0.448,
+      "acc_norm_stderr,none": 0.022261697292270143
     },
     "piqa": {
       "name": "piqa",
       "alias": "piqa",
       "sample_len": 500,
-      "acc,none": 0.7,
-      "acc_stderr,none": 0.020514426225627987,
-      "acc_norm,none": 0.69,
-      "acc_norm_stderr,none": 0.020704041021724684
+      "acc,none": 0.698,
+      "acc_stderr,none": 0.020553269174209188,
+      "acc_norm,none": 0.688,
+      "acc_norm_stderr,none": 0.02074059653648807
     },
     "arc_easy": {
       "name": "arc_easy",
       "alias": "arc_easy",
       "sample_len": 500,
       "acc,none": 0.536,
-      "acc_stderr,none": 0.02232498173838533,
-      "acc_norm,none": 0.488,
-      "acc_norm_stderr,none": 0.022376626797927058
+      "acc_stderr,none": 0.022324981738385246,
+      "acc_norm,none": 0.486,
+      "acc_norm_stderr,none": 0.02237429816635318
     }
   },
   "group_subtasks": {},
@@ -85,7 +85,7 @@
       "doc_to_decontamination_query": "Question: {{question}}\nAnswer:",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/arc/arc_easy.yaml"
+        "config_source": "site-packages/lm_eval/tasks/arc/arc_easy.yaml"
       }
     },
     "hellaswag": {
@@ -104,7 +104,7 @@
       "fewshot_config": {
         "sampler": "default",
         "split": null,
-        "process_docs": "<function process_docs at 0x7421ede032e0>",
+        "process_docs": "<function process_docs at 0x16ec5e840>",
         "fewshot_indices": null,
         "samples": null,
         "doc_to_text": "{{query}}",
@@ -132,7 +132,7 @@
       "should_decontaminate": false,
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/hellaswag/hellaswag.yaml"
+        "config_source": "site-packages/lm_eval/tasks/hellaswag/hellaswag.yaml"
       }
     },
     "lambada_openai": {
@@ -178,7 +178,7 @@
       "doc_to_decontamination_query": "{{text}}",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/lambada/lambada_openai.yaml"
+        "config_source": "site-packages/lm_eval/tasks/lambada/lambada_openai.yaml"
       }
     },
     "piqa": {
@@ -225,7 +225,7 @@
       "doc_to_decontamination_query": "goal",
       "metadata": {
         "version": 1.0,
-        "config_source": "/usr/local/lib/python3.12/dist-packages/lm_eval/tasks/piqa/piqa.yaml"
+        "config_source": "site-packages/lm_eval/tasks/piqa/piqa.yaml"
       }
     }
   },
@@ -293,9 +293,9 @@
     "fewshot_seed": 1974
   },
   "git_hash": null,
-  "date": 1797526314.4488075,
-  "pretty_env_info": "PyTorch version: 2.8.0+cu129\nIs debug build: False\nCUDA used to build PyTorch: 12.9\nROCM used to build PyTorch: N/A\n\nOS: Ubuntu 24.04.5 LTS (x86_64)\nGCC version: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nClang version: Could not collect\nCMake version: version 3.28.3\nLibc version: glibc-2.39\n\nPython version: 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0] (64-bit runtime)\nPython platform: Linux-6.8.0-149-generic-x86_64-with-glibc2.39\nIs CUDA available: True\nCUDA runtime version: Could not collect\nCUDA_MODULE_LOADING set to: LAZY\nGPU models and configuration: GPU 0: NVIDIA H100 80GB HBM3\nNvidia driver version: 595.112.07\ncuDNN version: Probably one of the following:\n/usr/lib/x86_64-linux-gnu/libcudnn.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_adv.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_cnn.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_precompiled.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_runtime_compiled.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_graph.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_heuristic.so.9.20.0\n/usr/lib/x86_64-linux-gnu/libcudnn_ops.so.9.20.0\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: True\n\nCPU:\nArchitecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 57 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  208\nOn-line CPU(s) list:                     0-207\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) Platinum 8470\nCPU family:                              6\nModel:                                   143\nThread(s) per core:                      2\nCore(s) per socket:                      52\nSocket(s):                               2\nStepping:                                8\nCPU(s) scaling MHz:                      27%\nCPU max MHz:                             3800.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                4000.00\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cat_l2 cdp_l3 intel_ppin cdp_l2 ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local split_lock_detect user_shstk avx_vnni avx512_bf16 wbnoinvd dtherm ida arat pln pts vnmi avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq la57 rdpid bus_lock_detect cldemote movdiri movdir64b enqcmd fsrm md_clear serialize tsxldtrk pconfig arch_lbr ibt amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities ibpb_exit_to_user\nVirtualization:                          VT-x\nL1d cache:                               4.9 MiB (104 instances)\nL1i cache:                               3.3 MiB (104 instances)\nL2 cache:                                208 MiB (104 instances)\nL3 cache:                                210 MiB (2 instances)\nNUMA node(s):                            2\nNUMA node0 CPU(s):                       0-51,104-155\nNUMA node1 CPU(s):                       52-103,156-207\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n\nVersions of relevant libraries:\n[pip3] numpy==2.5.4\n[pip3] nvidia-cublas-cu12==12.9.1.4\n[pip3] nvidia-cuda-cupti-cu12==12.9.79\n[pip3] nvidia-cuda-nvrtc-cu12==12.9.86\n[pip3] nvidia-cuda-runtime-cu12==12.9.79\n[pip3] nvidia-cudnn-cu12==9.10.2.21\n[pip3] nvidia-cufft-cu12==11.4.1.4\n[pip3] nvidia-curand-cu12==10.3.10.19\n[pip3] nvidia-cusolver-cu12==11.7.5.82\n[pip3] nvidia-cusparse-cu12==12.5.10.65\n[pip3] nvidia-cusparselt-cu12==0.7.1\n[pip3] nvidia-nccl-cu12==2.27.3\n[pip3] nvidia-nvjitlink-cu12==12.9.86\n[pip3] nvidia-nvtx-cu12==12.9.79\n[pip3] torch==2.8.0+cu129\n[pip3] torchaudio==2.8.0+cu129\n[pip3] torchvision==0.23.0+cu129\n[pip3] triton==3.4.0\n[conda] Could not collect",
-  "transformers_version": "5.27.1",
+  "date": 1797609003.844207,
+  "pretty_env_info": "PyTorch version: 2.9.0\nIs debug build: False\nCUDA used to build PyTorch: None\nROCM used to build PyTorch: N/A\n\nOS: macOS 26.6.2 (arm64)\nGCC version: Could not collect\nClang version: 17.0.0 (clang-1700.0.13.3)\nCMake version: Could not collect\nLibc version: N/A\n\nPython version: 3.11.8 | packaged by conda-forge | (main, Feb 16 2024, 20:49:36) [Clang 16.0.6 ] (64-bit runtime)\nPython platform: macOS-26.6.2-arm64-arm-64bit\nIs CUDA available: False\nCUDA runtime version: No CUDA\nCUDA_MODULE_LOADING set to: N/A\nGPU models and configuration: No CUDA\nNvidia driver version: No CUDA\ncuDNN version: No CUDA\nIs XPU available: False\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: True\n\nCPU:\nApple M1 Pro\n\nVersions of relevant libraries:\n[pip3] flake8==6.0.0\n[pip3] mypy==1.18.2\n[pip3] mypy-extensions==1.0.0\n[pip3] numpy==2.4.6\n[pip3] numpydoc==1.5.0\n[pip3] optree==0.19.1\n[pip3] torch==2.9.0\n[pip3] torchaudio==2.9.0\n[pip3] torchvision==0.24.0\n[conda] numpy                     1.26.4                   pypi_0    pypi\n[conda] numpy-base                1.26.4          py311hfbfe69c_0  \n[conda] numpydoc                  1.5.0           py311hca03da5_0  \n[conda] optree                    0.19.1                   pypi_0    pypi\n[conda] tbb                       2021.8.0             h48ca7d4_0  \n[conda] torch                     2.9.0                    pypi_0    pypi\n[conda] torchaudio                2.9.0                    pypi_0    pypi\n[conda] torchvision               0.24.0                   pypi_0    pypi",
+  "transformers_version": "5.12.0",
   "lm_eval_version": "0.4.13",
   "upper_git_hash": null
 }

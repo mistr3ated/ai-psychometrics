@@ -58,9 +58,10 @@ prime?) was dropped because every model was at chance.
 
 The comparison models were tested on 10 December 2026 (graded maths, WikiText, sequences and next prime on
 12 December; sequences and next prime on CPU in 32-bit precision), seedling-124m-gpt2 on 12 December and
-seedling-124m-llama on 13 and 14 December, seedling-124m-llama-deep on 16 December and seedling-326m-a124m-moe on 17 December, with the settings in
+seedling-124m-llama on 13 and 14 December, seedling-124m-llama-deep on 16 December and seedling-326m-a124m-moe on 18 December, with the settings in
 `run_table.sh`. seedling-124m-gpt2 and seedling-124m-llama took the 0-shot tests on the GPU straight after training
-and the 3-shot tests on a Mac; seedling-124m-llama-deep and seedling-326m-a124m-moe took all their tests on the GPU straight after training.
+and the 3-shot tests on a Mac; seedling-124m-llama-deep took all its tests on the GPU straight after training, and
+seedling-326m-a124m-moe took all its tests on CPU in 32-bit precision.
 
 Checked 10 Dec 2026: the adapter's log-likelihood of a 1,024-token text equals Seedling's own cross-entropy
 on the same tokens (−5,668.771 both), and batched and single scoring agree. The per-item files

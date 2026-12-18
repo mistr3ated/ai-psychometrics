@@ -35,7 +35,7 @@ if __name__ == "__main__":
     p.add_argument("--label", default="", help="added to the results folder name")
     p.add_argument("--max-length", type=int, default=1024,
                    help="Hugging Face models: context length (1,024 = Seedling's and GPT-2's, for a fair comparison)")
-    p.add_argument("--device", help="Hugging Face models: cuda, mps or cpu (default: the fastest available)")
+    p.add_argument("--device", help="cuda, mps or cpu (default: the fastest available)")
     p.add_argument("--dtype", default="auto", help="Hugging Face models: auto (the model's own), float32, ...")
     args = p.parse_args()
 
@@ -46,7 +46,8 @@ if __name__ == "__main__":
         name = args.hf.split("/")[-1]
     else:
         model = SeedlingLM(args.code_dir, os.path.abspath(args.checkpoint),
-                           args.data_dir and os.path.abspath(args.data_dir), batch_size=args.batch_size)
+                           args.data_dir and os.path.abspath(args.data_dir), device=args.device,
+                           batch_size=args.batch_size)
         name = os.path.splitext(os.path.basename(args.checkpoint))[0]
     os.chdir(HERE)                                      # task files name their data relative to this folder
     results = lm_eval.simple_evaluate(model=model, tasks=args.tasks.split(","),
