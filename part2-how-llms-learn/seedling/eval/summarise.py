@@ -18,6 +18,7 @@ MODELS = [  # (results folder prefix, label); Seedling models are "best" + the l
     ("best_mix", "seedling-124m-gpt2 (124M, FineWeb mix, 20B tokens)"),
     ("best_llama", "seedling-124m-llama (124M, FineWeb mix, 20B tokens)"),
     ("best_llama_deep", "seedling-124m-llama-deep (124M, FineWeb mix, 20B tokens)"),
+    ("best_mamba", "seedling-124m-mamba (125M, FineWeb mix, 20B tokens)"),
     ("best_moe", "seedling-326m-a124m-moe (124M active, FineWeb mix, 20B tokens)"),
     ("gpt2", "GPT-2 small (124M)"),
     ("SmolLM2-135M", "SmolLM2-135M"),

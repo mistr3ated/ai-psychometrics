@@ -34,6 +34,8 @@ The folders follow the six parts of the book. Each one links to the chapter it b
 
 [**seedling-326m-a124m-moe**](part2-how-llms-learn/seedling/moe) (December 2026): seedling-124m-llama with a mixture of experts, with 326.6 million parameters in total and 124.8 million active per token: each layer's feed-forward layer is replaced by 8 experts, of which each token uses 2. Trained on the same 20 billion tokens of FineWeb and FineWeb-Edu, in the same order and with the same seed as the other Seedling models, on a rented H100 for US$119.80: validation loss 2.994 (perplexity 19.975), WikiText-2 .907 bits per byte. Only the feed-forward layer differs from seedling-124m-llama.
 
+[**seedling-124m-mamba**](part2-how-llms-learn/seedling/mamba) (December 2026) uses 23 Mamba-2 blocks and 125.2 million parameters. It has no attention layers. Trained on the same 20 billion tokens of FineWeb and FineWeb-Edu, in the same order and with the same seed as the other Seedling models, on a rented H100 for US$168.38. Validation loss was 3.090 (perplexity 21.966) and WikiText-2 scored .944 bits per byte.
+
 ## Part 3: Psychometric AI methods & tools
 
 | Code | What it does | Chapter |
