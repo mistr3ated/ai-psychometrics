@@ -1,5 +1,5 @@
 # seedling-124m-llama — settings (identical to seedling-124m-gpt2 except the model section)
-# Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
+# Released under the MIT License (see LICENSE).
 # Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 
 from dataclasses import dataclass

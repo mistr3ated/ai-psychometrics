@@ -1,5 +1,5 @@
 # Seedling — give a Seedling model tests through the EleutherAI lm-evaluation-harness
-# Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
+# Released under the MIT License (see LICENSE).
 # Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 #     python run_eval.py --code-dir ../gpt2 --checkpoint ../gpt2/runs/124M/best.pt --tasks nine_times_gen,nine_times_mc

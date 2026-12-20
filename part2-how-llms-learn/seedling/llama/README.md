@@ -105,4 +105,4 @@ Zhang, B., & Sennrich, R. (2019). Root mean square layer normalization. arXiv:19
 
 ## Licence
 
-Shared under a Creative Commons Attribution-NonCommercial 4.0 International License. Please cite: Guenole, N. (2025). *Psychometrics.ai: Transforming Behavioral Science with Machine Learning*. https://psychometrics.ai.
+Released under the MIT License. Please cite: Guenole, N. (2025). *Psychometrics.ai: Transforming Behavioral Science with Machine Learning*. https://psychometrics.ai.

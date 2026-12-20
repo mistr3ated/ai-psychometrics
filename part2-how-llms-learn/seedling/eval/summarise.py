@@ -1,5 +1,5 @@
 # Seedling — one table from everything in results/ (python summarise.py → results/summary.md)
-# Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
+# Released under the MIT License (see LICENSE).
 # Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # Besides right/wrong, the times-table multiple choice is scored on probability: the model's log-likelihoods

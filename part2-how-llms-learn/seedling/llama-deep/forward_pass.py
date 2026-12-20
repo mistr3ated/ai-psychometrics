@@ -1,6 +1,6 @@
 # seedling-124m-llama-deep — the model (forward pass): seedling-124m-llama's code in a deep, narrow shape
 # (27 layers of 576 dimensions in place of 12 of 768; the shape is set in config.py)
-# Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
+# Released under the MIT License (see LICENSE).
 # Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # seedling-124m-gpt2 (GPT-2 style) with the changes that make up the Llama 3 recipe (Touvron et al., 2023;

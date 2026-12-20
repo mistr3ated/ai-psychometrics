@@ -1,5 +1,5 @@
 # seedling-326m-a124m-moe — convert a checkpoint to a Hugging Face Mixtral model
-# Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
+# Released under the MIT License (see LICENSE).
 # Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # The model is a Mixtral (Jiang et al., 2024) in every respect that affects its outputs, so it is saved in the

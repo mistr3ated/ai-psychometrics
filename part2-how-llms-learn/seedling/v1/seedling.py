@@ -1,5 +1,5 @@
 # Seedling-v102.py
-# Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License. 
+# Released under the MIT License (see LICENSE).
 # You're very welcome to use the ideas, methods, and tools in your own work, whether that’s product development, internal tools, client services, or research. 
 # All I ask is that you don’t sell or repackage this content as-is, and you credit psychometrics.ai when using it: 
 # Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.

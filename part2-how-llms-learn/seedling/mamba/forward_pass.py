@@ -1,5 +1,5 @@
 # seedling-124m-mamba — the model (forward pass): a Mamba-2 language model with no attention
-# Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
+# Released under the MIT License (see LICENSE).
 # Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # Every layer is a Mamba-2 block (Dao & Gu, 2024), a selective state space model (Gu & Dao, 2023). There is no

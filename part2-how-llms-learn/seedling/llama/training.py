@@ -1,5 +1,5 @@
 # Seedling — training
-# Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
+# Released under the MIT License (see LICENSE).
 # Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # Each step: forward pass, cross-entropy loss, back propagation, AdamW update (see the

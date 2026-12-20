@@ -1,5 +1,5 @@
 # Seedling — optimiser and learning rate schedule
-# Everything on https://psychometrics.ai is shared under a Creative Commons Attribution-NonCommercial 4.0 International License.
+# Released under the MIT License (see LICENSE).
 # Guenole, N. (2025). Psychometrics.ai: Transforming Behavioral Science with Machine Learning. https://psychometrics.ai.
 #
 # See the chapter "How LLMs learn (4 of 4): Optimization". The worked example there takes one plain
