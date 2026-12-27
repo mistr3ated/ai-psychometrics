@@ -31,6 +31,16 @@ training, is in `figures/summary.md`.
 | `cloud_run_mix.sh` | Runs everything on a rented GPU: data, training, figures, tests | |
 | `cloud_resume_local.sh` | Resumes the run with checkpoints on the machine's local disk | |
 
+## Starting-weight seeds
+
+The same model trained three more times from new starting weights (seeds 2012, 2015 and 2026), with the same data, data order and settings. Each folder holds the exact code of its run and keeps 87 checkpoints, including the original 11. Run one with `RATE=<price per hour> DATA=<data folder> bash run.sh`.
+
+| Folder | Model | Validation loss | WikiText-2 bits per byte | Training cost |
+|---|---|---|---|---|
+| [`seedling-124m-gpt2-seed2012`](seedling-124m-gpt2-seed2012) | [seedling-124m-gpt2-seed2012](https://huggingface.co/psychometrics-ai/seedling-124m-gpt2-seed2012) | 3.153 | .956 | US$64.54 |
+| [`seedling-124m-gpt2-seed2015`](seedling-124m-gpt2-seed2015) | [seedling-124m-gpt2-seed2015](https://huggingface.co/psychometrics-ai/seedling-124m-gpt2-seed2015) | 3.148 | .956 | US$63.56 |
+| [`seedling-124m-gpt2-seed2026`](seedling-124m-gpt2-seed2026) | [seedling-124m-gpt2-seed2026](https://huggingface.co/psychometrics-ai/seedling-124m-gpt2-seed2026) | 3.160 | .959 | US$64.43 |
+
 ## Files from the training run
 
 | Path | Contents |

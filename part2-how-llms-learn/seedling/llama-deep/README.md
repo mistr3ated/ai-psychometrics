@@ -54,6 +54,16 @@ final models, at the same steps as seedling-124m-gpt2's.
 | `plots.py` | Draws the figures of the training run | |
 | `cloud_run_llama_deep.sh` | Runs training, figures and tests on a rented GPU, on seedling-124m-gpt2's token stream | |
 
+## Starting-weight seeds
+
+The same model trained three more times from new starting weights (seeds 2012, 2015 and 2026), with the same data, data order and settings. Each folder holds the exact code of its run and keeps 87 checkpoints, including the original 11. Run one with `RATE=<price per hour> DATA=<data folder> bash run.sh`.
+
+| Folder | Model | Validation loss | WikiText-2 bits per byte | Training cost |
+|---|---|---|---|---|
+| [`seedling-124m-llama-deep-seed2012`](seedling-124m-llama-deep-seed2012) | [seedling-124m-llama-deep-seed2012](https://huggingface.co/psychometrics-ai/seedling-124m-llama-deep-seed2012) | 3.105 | .945 | US$89.26 |
+| [`seedling-124m-llama-deep-seed2015`](seedling-124m-llama-deep-seed2015) | [seedling-124m-llama-deep-seed2015](https://huggingface.co/psychometrics-ai/seedling-124m-llama-deep-seed2015) | 3.102 | .943 | US$90.49 |
+| [`seedling-124m-llama-deep-seed2026`](seedling-124m-llama-deep-seed2026) | [seedling-124m-llama-deep-seed2026](https://huggingface.co/psychometrics-ai/seedling-124m-llama-deep-seed2026) | 3.103 | .942 | US$90.75 |
+
 ## Files from the training run
 
 | Path | Contents |

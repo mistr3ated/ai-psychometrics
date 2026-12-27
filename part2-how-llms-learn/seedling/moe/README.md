@@ -56,6 +56,16 @@ final models, at the same steps as seedling-124m-gpt2's.
 | `convert_to_hf.py` | Saves a trained model in Hugging Face's Mixtral format, so it loads with `AutoModelForCausalLM` | |
 | `cloud_run_moe.sh` | Runs training, figures, conversion and tests on a rented GPU, on seedling-124m-gpt2's token stream | |
 
+## Starting-weight seeds
+
+The same model trained three more times from new starting weights (seeds 2012, 2015 and 2026), with the same data, data order and settings. Each folder holds the exact code of its run and keeps 87 checkpoints, including the original 11. Run one with `RATE=<price per hour> DATA=<data folder> bash run.sh`.
+
+| Folder | Model | Validation loss | WikiText-2 bits per byte | Training cost |
+|---|---|---|---|---|
+| [`seedling-326m-a124m-moe-seed2012`](seedling-326m-a124m-moe-seed2012) | [seedling-326m-a124m-moe-seed2012](https://huggingface.co/psychometrics-ai/seedling-326m-a124m-moe-seed2012) | 2.990 | .908 | US$117.41 |
+| [`seedling-326m-a124m-moe-seed2015`](seedling-326m-a124m-moe-seed2015) | [seedling-326m-a124m-moe-seed2015](https://huggingface.co/psychometrics-ai/seedling-326m-a124m-moe-seed2015) | 2.999 | .909 | US$116.68 |
+| [`seedling-326m-a124m-moe-seed2026`](seedling-326m-a124m-moe-seed2026) | [seedling-326m-a124m-moe-seed2026](https://huggingface.co/psychometrics-ai/seedling-326m-a124m-moe-seed2026) | 2.992 | .907 | US$116.88 |
+
 ## Files from the training run
 
 | Path | Contents |

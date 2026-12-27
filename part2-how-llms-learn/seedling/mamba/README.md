@@ -24,6 +24,16 @@ For consistency with the other runs, the files under `runs/small/attention/` ret
 
 The 11 saved stages are initialization, 10M, 30M, 100M, 300M, 1B, 3B, 7B, 10B, 15B and 20B tokens. See the [run summary](figures/summary.md) and [comparison with six open models](../eval/figures/seedling_124m_mamba_model_comparison.png).
 
+## Starting-weight seeds
+
+The same model trained three more times from new starting weights (seeds 2012, 2015 and 2026), with the same data, data order and settings. Each folder holds the exact code of its run and keeps 87 checkpoints, including the original 11. Run one with `RATE=<price per hour> DATA=<data folder> bash run.sh`.
+
+| Folder | Model | Validation loss | WikiText-2 bits per byte | Training cost |
+|---|---|---|---|---|
+| [`seedling-124m-mamba-seed2012`](seedling-124m-mamba-seed2012) | [seedling-124m-mamba-seed2012](https://huggingface.co/psychometrics-ai/seedling-124m-mamba-seed2012) | 3.091 | .944 | US$166.37 |
+| [`seedling-124m-mamba-seed2015`](seedling-124m-mamba-seed2015) | [seedling-124m-mamba-seed2015](https://huggingface.co/psychometrics-ai/seedling-124m-mamba-seed2015) | 3.099 | .945 | US$164.10 |
+| [`seedling-124m-mamba-seed2026`](seedling-124m-mamba-seed2026) | [seedling-124m-mamba-seed2026](https://huggingface.co/psychometrics-ai/seedling-124m-mamba-seed2026) | 3.087 | .940 | US$198.90 |
+
 ## Reproduce the run
 
 Use a fresh working directory for a new run. The included logs in `runs/small` describe the original run. The commands below use a separate output directory. The shared [manifest](../gpt2/data_mix/manifest.json) records the data revisions. Allow space for the 80 GB token stream and the training checkpoints.
