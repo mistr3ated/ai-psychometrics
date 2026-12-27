@@ -1,7 +1,7 @@
 # seedling-124m-llama
 
 A Llama 3-style language model of about 124M parameters, written from the ground up in PyTorch and trained on
-the same 20 billion tokens of FineWeb and FineWeb-Edu, in the same order and with the same seed, as
+the same 20 billion tokens of FineWeb and FineWeb-Edu, in the same order, as
 [seedling-124m-gpt2](../gpt2). Only the architecture differs. It accompanies the Seedling chapter on
 [psychometrics.ai](https://psychometrics.ai/llm-training).
 

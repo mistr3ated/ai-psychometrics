@@ -3,7 +3,7 @@
 A mixture-of-experts version of [seedling-124m-llama](../llama): the same Llama 3-style code with each layer's
 feed-forward layer replaced by 8 experts, of which each token uses 2. It has 326.6 million parameters in total and
 124.8 million active per token, the size of seedling-124m-llama. It is trained on the same 20 billion tokens of
-FineWeb and FineWeb-Edu, in the same order and with the same seed, as [seedling-124m-gpt2](../gpt2),
+FineWeb and FineWeb-Edu, in the same order, as [seedling-124m-gpt2](../gpt2),
 seedling-124m-llama and [seedling-124m-llama-deep](../llama-deep). Only the feed-forward layer differs from
 seedling-124m-llama. It accompanies the Seedling chapter on [psychometrics.ai](https://psychometrics.ai/llm-training).
 

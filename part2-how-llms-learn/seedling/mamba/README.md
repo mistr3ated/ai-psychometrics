@@ -1,6 +1,6 @@
 # seedling-124m-mamba
 
-A 125.2 million parameter Mamba-2 language model trained on the same 20 billion tokens of FineWeb and FineWeb-Edu, in the same order and with the same tokenizer and seed (1974), as the other Seedling models. It accompanies the Seedling chapter on [psychometrics.ai](https://psychometrics.ai/llm-training).
+A 125.2 million parameter Mamba-2 language model trained on the same 20 billion tokens of FineWeb and FineWeb-Edu, in the same order and with the same tokenizer, as the other Seedling models. It accompanies the Seedling chapter on [psychometrics.ai](https://psychometrics.ai/llm-training).
 
 ## What changes from seedling-124m-llama
 

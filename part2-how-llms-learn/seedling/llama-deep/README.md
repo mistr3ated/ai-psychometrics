@@ -2,7 +2,7 @@
 
 A deep, narrow version of [seedling-124m-llama](../llama): the same Llama 3-style code and about the same number of
 parameters, arranged as 27 layers of 576 dimensions in place of 12 layers of 768. It is trained on the same
-20 billion tokens of FineWeb and FineWeb-Edu, in the same order and with the same seed, as
+20 billion tokens of FineWeb and FineWeb-Edu, in the same order, as
 [seedling-124m-gpt2](../gpt2) and seedling-124m-llama. Only the shape differs from seedling-124m-llama. It
 accompanies the Seedling chapter on [psychometrics.ai](https://psychometrics.ai/llm-training).
 
