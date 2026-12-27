@@ -2,7 +2,7 @@
 
 # Psychometrics.ai: code for the book
 
-I am a psychologist interested in how artificial intelligence can improve psychometric assessment. This repository holds the code for my free online book, [psychometrics.ai](https://psychometrics.ai). The aim is to understand deep learning models from the inside and to show how to use them for psychological measurement.
+I am a psychologist interested in how artificial intelligence can improve psychometric assessment. This repository holds the code for my free online book, [psychometrics.ai](https://psychometrics.ai). The aim is to understand modern AI systems through the lens of psychological measurement and to show how they can be used for measurement of people and of AI systems themselves.
 
 ![How transformers are used across the life of a test](images/assessment-lifecycle.png)
 
