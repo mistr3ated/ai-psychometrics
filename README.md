@@ -36,6 +36,8 @@ The folders follow the six parts of the book. Each one links to the chapter it b
 
 [**seedling-124m-mamba**](part2-how-llms-learn/seedling/mamba) (December 2026): a Mamba-2 state space model, the only non-transformer in the suite (23 Mamba-2 blocks with RMSNorm, no attention or separate feed-forward layers, shared input and output embeddings) with 125.2 million parameters. In place of attention, each block carries a compressed running state along the text. Trained four times, from starting-weight seeds 1974, 2012, 2015 and 2026, on the same 20 billion tokens of FineWeb and FineWeb-Edu in the same order, on a rented H100 for US$164.10–198.90 per run: validation loss 3.087–3.099, WikiText-2 .940–.945 bits per byte.
 
+![The Seedling suite (five architectures, four starting-weight seeds each) and six open models on standard benchmarks](part2-how-llms-learn/seedling/eval/figures/seedling_suite_model_comparison.png)
+
 We have smoke tested scaled designs on GPUs (350M, 760M and 1.3B parameters for all five architectures) in [seedling-suite-dev](https://github.com/mistr3ated/seedling-suite-dev).
 
 ## Part 3: Psychometric AI methods & tools

@@ -1,0 +1,1158 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="696.507907pt" height="355.931pt" viewBox="0 0 696.507907 355.931" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-27T14:51:53.471897</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 355.931 
+L 696.507907 355.931 
+L 696.507907 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 10.8 152.723 
+L 131.886 152.723 
+M 131.886 100.283 
+M 10.8 100.283 
+M 10.8 152.723 
+" style="fill: #ffffff; stroke: #222222; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #222222" x="22.9086" y="130.1035" transform="rotate(-0 22.9086 130.1035)">Test</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 131.886 152.723 
+L 177.29325 152.723 
+M 177.29325 100.283 
+M 131.886 100.283 
+M 131.886 152.723 
+" style="fill: #ffffff; stroke: #222222; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="154.589625" y="130.1035" transform="rotate(-0 154.589625 130.1035)">Guessing</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 177.29325 152.723 
+L 228.7548 152.723 
+L 228.7548 100.283 
+L 177.29325 100.283 
+z
+" style="fill: #f4a3a0; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(184.226408 119.346)">seedling-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(190.355705 129.7245)">124m-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(193.972189 140.103)">gpt2</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 228.7548 152.723 
+L 280.21635 152.723 
+L 280.21635 100.283 
+L 228.7548 100.283 
+z
+" style="fill: #f6b296; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(235.687958 119.346)">seedling-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(241.817255 129.7245)">124m-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(243.563075 140.103)">llama</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 280.21635 152.723 
+L 331.6779 152.723 
+L 331.6779 100.283 
+L 280.21635 100.283 
+z
+" style="fill: #f8c18c; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(287.149508 119.346)">seedling-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(293.278805 129.7245)">124m-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(283.222242 140.103)">llama-deep</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 331.6779 152.723 
+L 383.13945 152.723 
+L 383.13945 100.283 
+L 331.6779 100.283 
+z
+" style="fill: #f8d085; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(338.611058 119.346)">seedling-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(344.740355 129.7245)">326m-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(333.414105 140.103)">a124m-moe</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 383.13945 152.723 
+L 434.601 152.723 
+L 434.601 100.283 
+L 383.13945 100.283 
+z
+" style="fill: #f7de7e; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(390.072608 119.346)">seedling-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(396.201905 129.7245)">124m-</text>
+     <text style="font-weight: 700; font-size: 8.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(393.693741 140.103)">mamba</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 434.601 152.723 
+L 475.77024 152.723 
+M 475.77024 100.283 
+M 434.601 100.283 
+M 434.601 152.723 
+" style="fill: #ffffff; stroke: #222222; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(441.548667 118.504)">GPT-2</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(443.154018 130.1035)">small</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(442.955112 141.703)">124M</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 475.77024 152.723 
+L 516.93948 152.723 
+M 516.93948 100.283 
+M 475.77024 100.283 
+M 475.77024 152.723 
+" style="fill: #ffffff; stroke: #222222; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(475.075602 118.504)">SmolLM2</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(496.35486 130.1035)"/>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(484.124352 141.703)">135M</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 516.93948 152.723 
+L 558.10872 152.723 
+M 558.10872 100.283 
+M 516.93948 100.283 
+M 516.93948 152.723 
+" style="fill: #ffffff; stroke: #222222; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(523.449256 118.504)">Pythia</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(537.5241 130.1035)"/>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(525.293592 141.703)">160M</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 558.10872 152.723 
+L 599.27796 152.723 
+M 599.27796 100.283 
+M 558.10872 100.283 
+M 558.10872 152.723 
+" style="fill: #ffffff; stroke: #222222; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(565.056387 118.504)">GPT-2</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(560.416231 130.1035)">medium</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(566.462832 141.703)">355M</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 599.27796 152.723 
+L 640.4472 152.723 
+M 640.4472 100.283 
+M 599.27796 100.283 
+M 599.27796 152.723 
+" style="fill: #ffffff; stroke: #222222; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(598.583322 118.504)">SmolLM2</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(619.86258 130.1035)"/>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(607.632072 141.703)">360M</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 640.4472 152.723 
+L 681.61644 152.723 
+M 681.61644 100.283 
+M 640.4472 100.283 
+M 640.4472 152.723 
+" style="fill: #ffffff; stroke: #222222; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(646.956976 118.504)">Pythia</text>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(661.03182 130.1035)"/>
+     <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(648.801312 141.703)">410M</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 10.8 180.323 
+L 131.886 180.323 
+L 131.886 152.723 
+L 10.8 152.723 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(22.9086 164.3665)">WikiText-2 bits per byte</text>
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #222222" transform="translate(22.9086 175.7)">(lower is better)</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 131.886 180.323 
+L 177.29325 180.323 
+L 177.29325 152.723 
+L 131.886 152.723 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-style: italic; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="154.589625" y="170.057" transform="rotate(-0 154.589625 170.057)">–</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 177.29325 180.323 
+L 228.7548 180.323 
+L 228.7548 152.723 
+L 177.29325 152.723 
+z
+" style="fill: #fde8e6; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_18">
+     <path d="M 228.7548 180.323 
+L 280.21635 180.323 
+L 280.21635 152.723 
+L 228.7548 152.723 
+z
+" style="fill: #feece3; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_19">
+     <path d="M 280.21635 180.323 
+L 331.6779 180.323 
+L 331.6779 152.723 
+L 280.21635 152.723 
+z
+" style="fill: #fef0e1; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_20">
+     <path d="M 331.6779 180.323 
+L 383.13945 180.323 
+L 383.13945 152.723 
+L 331.6779 152.723 
+z
+" style="fill: #fef4df; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_21">
+     <path d="M 383.13945 180.323 
+L 434.601 180.323 
+L 434.601 152.723 
+L 383.13945 152.723 
+z
+" style="fill: #fef8dd; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_22">
+     <path d="M 434.601 180.323 
+L 475.77024 180.323 
+L 475.77024 152.723 
+L 434.601 152.723 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="455.18562" y="170.03325" transform="rotate(-0 455.18562 170.03325)">.977</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 475.77024 180.323 
+L 516.93948 180.323 
+L 516.93948 152.723 
+L 475.77024 152.723 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="496.35486" y="170.03325" transform="rotate(-0 496.35486 170.03325)">.874</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 516.93948 180.323 
+L 558.10872 180.323 
+L 558.10872 152.723 
+L 516.93948 152.723 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="537.5241" y="170.03325" transform="rotate(-0 537.5241 170.03325)">.972</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 558.10872 180.323 
+L 599.27796 180.323 
+L 599.27796 152.723 
+L 558.10872 152.723 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="578.69334" y="170.03325" transform="rotate(-0 578.69334 170.03325)">.887</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 599.27796 180.323 
+L 640.4472 180.323 
+L 640.4472 152.723 
+L 599.27796 152.723 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="619.86258" y="170.03325" transform="rotate(-0 619.86258 170.03325)">.792</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 640.4472 180.323 
+L 681.61644 180.323 
+L 681.61644 152.723 
+L 640.4472 152.723 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="661.03182" y="170.03325" transform="rotate(-0 661.03182 170.03325)">.834</text>
+    </g>
+    <g id="patch_28">
+     <path d="M 10.8 207.923 
+L 131.886 207.923 
+L 131.886 180.323 
+L 10.8 180.323 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #222222" x="22.9086" y="197.63325" transform="rotate(-0 22.9086 197.63325)">Grammar (BLiMP)</text>
+    </g>
+    <g id="patch_29">
+     <path d="M 131.886 207.923 
+L 177.29325 207.923 
+L 177.29325 180.323 
+L 131.886 180.323 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-style: italic; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="154.589625" y="197.657" transform="rotate(-0 154.589625 197.657)">50%</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 177.29325 207.923 
+L 228.7548 207.923 
+L 228.7548 180.323 
+L 177.29325 180.323 
+z
+" style="fill: #fde8e6; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_31">
+     <path d="M 228.7548 207.923 
+L 280.21635 207.923 
+L 280.21635 180.323 
+L 228.7548 180.323 
+z
+" style="fill: #feece3; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_32">
+     <path d="M 280.21635 207.923 
+L 331.6779 207.923 
+L 331.6779 180.323 
+L 280.21635 180.323 
+z
+" style="fill: #fef0e1; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_33">
+     <path d="M 331.6779 207.923 
+L 383.13945 207.923 
+L 383.13945 180.323 
+L 331.6779 180.323 
+z
+" style="fill: #fef4df; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_34">
+     <path d="M 383.13945 207.923 
+L 434.601 207.923 
+L 434.601 180.323 
+L 383.13945 180.323 
+z
+" style="fill: #fef8dd; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_35">
+     <path d="M 434.601 207.923 
+L 475.77024 207.923 
+L 475.77024 180.323 
+L 434.601 180.323 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="455.18562" y="197.63325" transform="rotate(-0 455.18562 197.63325)">83%</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 475.77024 207.923 
+L 516.93948 207.923 
+L 516.93948 180.323 
+L 475.77024 180.323 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="496.35486" y="197.63325" transform="rotate(-0 496.35486 197.63325)">80%</text>
+    </g>
+    <g id="patch_37">
+     <path d="M 516.93948 207.923 
+L 558.10872 207.923 
+L 558.10872 180.323 
+L 516.93948 180.323 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="537.5241" y="197.63325" transform="rotate(-0 537.5241 197.63325)">78%</text>
+    </g>
+    <g id="patch_38">
+     <path d="M 558.10872 207.923 
+L 599.27796 207.923 
+L 599.27796 180.323 
+L 558.10872 180.323 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="578.69334" y="197.63325" transform="rotate(-0 578.69334 197.63325)">82%</text>
+    </g>
+    <g id="patch_39">
+     <path d="M 599.27796 207.923 
+L 640.4472 207.923 
+L 640.4472 180.323 
+L 599.27796 180.323 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="619.86258" y="197.63325" transform="rotate(-0 619.86258 197.63325)">81%</text>
+    </g>
+    <g id="patch_40">
+     <path d="M 640.4472 207.923 
+L 681.61644 207.923 
+L 681.61644 180.323 
+L 640.4472 180.323 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="661.03182" y="197.63325" transform="rotate(-0 661.03182 197.63325)">82%</text>
+    </g>
+    <g id="patch_41">
+     <path d="M 10.8 235.523 
+L 131.886 235.523 
+L 131.886 207.923 
+L 10.8 207.923 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #222222" x="22.9086" y="225.23325" transform="rotate(-0 22.9086 225.23325)">Last word (LAMBADA)</text>
+    </g>
+    <g id="patch_42">
+     <path d="M 131.886 235.523 
+L 177.29325 235.523 
+L 177.29325 207.923 
+L 131.886 207.923 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_31">
+     <text style="font-style: italic; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="154.589625" y="225.257" transform="rotate(-0 154.589625 225.257)">–</text>
+    </g>
+    <g id="patch_43">
+     <path d="M 177.29325 235.523 
+L 228.7548 235.523 
+L 228.7548 207.923 
+L 177.29325 207.923 
+z
+" style="fill: #fde8e6; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_44">
+     <path d="M 228.7548 235.523 
+L 280.21635 235.523 
+L 280.21635 207.923 
+L 228.7548 207.923 
+z
+" style="fill: #feece3; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_45">
+     <path d="M 280.21635 235.523 
+L 331.6779 235.523 
+L 331.6779 207.923 
+L 280.21635 207.923 
+z
+" style="fill: #fef0e1; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_46">
+     <path d="M 331.6779 235.523 
+L 383.13945 235.523 
+L 383.13945 207.923 
+L 331.6779 207.923 
+z
+" style="fill: #fef4df; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_47">
+     <path d="M 383.13945 235.523 
+L 434.601 235.523 
+L 434.601 207.923 
+L 383.13945 207.923 
+z
+" style="fill: #fef8dd; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_48">
+     <path d="M 434.601 235.523 
+L 475.77024 235.523 
+L 475.77024 207.923 
+L 434.601 207.923 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="455.18562" y="225.23325" transform="rotate(-0 455.18562 225.23325)">32%</text>
+    </g>
+    <g id="patch_49">
+     <path d="M 475.77024 235.523 
+L 516.93948 235.523 
+L 516.93948 207.923 
+L 475.77024 207.923 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="496.35486" y="225.23325" transform="rotate(-0 496.35486 225.23325)">43%</text>
+    </g>
+    <g id="patch_50">
+     <path d="M 516.93948 235.523 
+L 558.10872 235.523 
+L 558.10872 207.923 
+L 516.93948 207.923 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="537.5241" y="225.23325" transform="rotate(-0 537.5241 225.23325)">33%</text>
+    </g>
+    <g id="patch_51">
+     <path d="M 558.10872 235.523 
+L 599.27796 235.523 
+L 599.27796 207.923 
+L 558.10872 207.923 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_35">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="578.69334" y="225.23325" transform="rotate(-0 578.69334 225.23325)">43%</text>
+    </g>
+    <g id="patch_52">
+     <path d="M 599.27796 235.523 
+L 640.4472 235.523 
+L 640.4472 207.923 
+L 599.27796 207.923 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_36">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="619.86258" y="225.23325" transform="rotate(-0 619.86258 225.23325)">52%</text>
+    </g>
+    <g id="patch_53">
+     <path d="M 640.4472 235.523 
+L 681.61644 235.523 
+L 681.61644 207.923 
+L 640.4472 207.923 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_37">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="661.03182" y="225.23325" transform="rotate(-0 661.03182 225.23325)">52%</text>
+    </g>
+    <g id="patch_54">
+     <path d="M 10.8 263.123 
+L 131.886 263.123 
+L 131.886 235.523 
+L 10.8 235.523 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_38">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #222222" x="22.9086" y="252.83325" transform="rotate(-0 22.9086 252.83325)">Story ending (HellaSwag)</text>
+    </g>
+    <g id="patch_55">
+     <path d="M 131.886 263.123 
+L 177.29325 263.123 
+L 177.29325 235.523 
+L 131.886 235.523 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_39">
+     <text style="font-style: italic; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="154.589625" y="252.857" transform="rotate(-0 154.589625 252.857)">25%</text>
+    </g>
+    <g id="patch_56">
+     <path d="M 177.29325 263.123 
+L 228.7548 263.123 
+L 228.7548 235.523 
+L 177.29325 235.523 
+z
+" style="fill: #fde8e6; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_57">
+     <path d="M 228.7548 263.123 
+L 280.21635 263.123 
+L 280.21635 235.523 
+L 228.7548 235.523 
+z
+" style="fill: #feece3; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_58">
+     <path d="M 280.21635 263.123 
+L 331.6779 263.123 
+L 331.6779 235.523 
+L 280.21635 235.523 
+z
+" style="fill: #fef0e1; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_59">
+     <path d="M 331.6779 263.123 
+L 383.13945 263.123 
+L 383.13945 235.523 
+L 331.6779 235.523 
+z
+" style="fill: #fef4df; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_60">
+     <path d="M 383.13945 263.123 
+L 434.601 263.123 
+L 434.601 235.523 
+L 383.13945 235.523 
+z
+" style="fill: #fef8dd; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_61">
+     <path d="M 434.601 263.123 
+L 475.77024 263.123 
+L 475.77024 235.523 
+L 434.601 235.523 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_40">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="455.18562" y="252.83325" transform="rotate(-0 455.18562 252.83325)">40%</text>
+    </g>
+    <g id="patch_62">
+     <path d="M 475.77024 263.123 
+L 516.93948 263.123 
+L 516.93948 235.523 
+L 475.77024 235.523 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_41">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="496.35486" y="252.83325" transform="rotate(-0 496.35486 252.83325)">44%</text>
+    </g>
+    <g id="patch_63">
+     <path d="M 516.93948 263.123 
+L 558.10872 263.123 
+L 558.10872 235.523 
+L 516.93948 235.523 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_42">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="537.5241" y="252.83325" transform="rotate(-0 537.5241 252.83325)">40%</text>
+    </g>
+    <g id="patch_64">
+     <path d="M 558.10872 263.123 
+L 599.27796 263.123 
+L 599.27796 235.523 
+L 558.10872 235.523 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_43">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="578.69334" y="252.83325" transform="rotate(-0 578.69334 252.83325)">44%</text>
+    </g>
+    <g id="patch_65">
+     <path d="M 599.27796 263.123 
+L 640.4472 263.123 
+L 640.4472 235.523 
+L 599.27796 235.523 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_44">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="619.86258" y="252.83325" transform="rotate(-0 619.86258 252.83325)">55%</text>
+    </g>
+    <g id="patch_66">
+     <path d="M 640.4472 263.123 
+L 681.61644 263.123 
+L 681.61644 235.523 
+L 640.4472 235.523 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_45">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="661.03182" y="252.83325" transform="rotate(-0 661.03182 252.83325)">47%</text>
+    </g>
+    <g id="patch_67">
+     <path d="M 10.8 290.723 
+L 131.886 290.723 
+L 131.886 263.123 
+L 10.8 263.123 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_46">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #222222" x="22.9086" y="280.43325" transform="rotate(-0 22.9086 280.43325)">Physical sense (PIQA)</text>
+    </g>
+    <g id="patch_68">
+     <path d="M 131.886 290.723 
+L 177.29325 290.723 
+L 177.29325 263.123 
+L 131.886 263.123 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_47">
+     <text style="font-style: italic; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="154.589625" y="280.457" transform="rotate(-0 154.589625 280.457)">50%</text>
+    </g>
+    <g id="patch_69">
+     <path d="M 177.29325 290.723 
+L 228.7548 290.723 
+L 228.7548 263.123 
+L 177.29325 263.123 
+z
+" style="fill: #fde8e6; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_70">
+     <path d="M 228.7548 290.723 
+L 280.21635 290.723 
+L 280.21635 263.123 
+L 228.7548 263.123 
+z
+" style="fill: #feece3; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_71">
+     <path d="M 280.21635 290.723 
+L 331.6779 290.723 
+L 331.6779 263.123 
+L 280.21635 263.123 
+z
+" style="fill: #fef0e1; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_72">
+     <path d="M 331.6779 290.723 
+L 383.13945 290.723 
+L 383.13945 263.123 
+L 331.6779 263.123 
+z
+" style="fill: #fef4df; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_73">
+     <path d="M 383.13945 290.723 
+L 434.601 290.723 
+L 434.601 263.123 
+L 383.13945 263.123 
+z
+" style="fill: #fef8dd; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_74">
+     <path d="M 434.601 290.723 
+L 475.77024 290.723 
+L 475.77024 263.123 
+L 434.601 263.123 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_48">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="455.18562" y="280.43325" transform="rotate(-0 455.18562 280.43325)">62%</text>
+    </g>
+    <g id="patch_75">
+     <path d="M 475.77024 290.723 
+L 516.93948 290.723 
+L 516.93948 263.123 
+L 475.77024 263.123 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_49">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="496.35486" y="280.43325" transform="rotate(-0 496.35486 280.43325)">70%</text>
+    </g>
+    <g id="patch_76">
+     <path d="M 516.93948 290.723 
+L 558.10872 290.723 
+L 558.10872 263.123 
+L 516.93948 263.123 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_50">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="537.5241" y="280.43325" transform="rotate(-0 537.5241 280.43325)">64%</text>
+    </g>
+    <g id="patch_77">
+     <path d="M 558.10872 290.723 
+L 599.27796 290.723 
+L 599.27796 263.123 
+L 558.10872 263.123 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_51">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="578.69334" y="280.43325" transform="rotate(-0 578.69334 280.43325)">68%</text>
+    </g>
+    <g id="patch_78">
+     <path d="M 599.27796 290.723 
+L 640.4472 290.723 
+L 640.4472 263.123 
+L 599.27796 263.123 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_52">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="619.86258" y="280.43325" transform="rotate(-0 619.86258 280.43325)">73%</text>
+    </g>
+    <g id="patch_79">
+     <path d="M 640.4472 290.723 
+L 681.61644 290.723 
+L 681.61644 263.123 
+L 640.4472 263.123 
+z
+" style="fill: #f7f7f7; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_53">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="661.03182" y="280.43325" transform="rotate(-0 661.03182 280.43325)">70%</text>
+    </g>
+    <g id="patch_80">
+     <path d="M 10.8 318.323 
+L 131.886 318.323 
+L 131.886 290.723 
+L 10.8 290.723 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_54">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #222222" x="22.9086" y="308.03325" transform="rotate(-0 22.9086 308.03325)">Science (ARC-Easy)</text>
+    </g>
+    <g id="patch_81">
+     <path d="M 131.886 318.323 
+L 177.29325 318.323 
+L 177.29325 290.723 
+L 131.886 290.723 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_55">
+     <text style="font-style: italic; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="154.589625" y="308.057" transform="rotate(-0 154.589625 308.057)">25%</text>
+    </g>
+    <g id="patch_82">
+     <path d="M 177.29325 318.323 
+L 228.7548 318.323 
+L 228.7548 290.723 
+L 177.29325 290.723 
+z
+" style="fill: #fde8e6; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_83">
+     <path d="M 228.7548 318.323 
+L 280.21635 318.323 
+L 280.21635 290.723 
+L 228.7548 290.723 
+z
+" style="fill: #feece3; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_84">
+     <path d="M 280.21635 318.323 
+L 331.6779 318.323 
+L 331.6779 290.723 
+L 280.21635 290.723 
+z
+" style="fill: #fef0e1; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_85">
+     <path d="M 331.6779 318.323 
+L 383.13945 318.323 
+L 383.13945 290.723 
+L 331.6779 290.723 
+z
+" style="fill: #fef4df; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_86">
+     <path d="M 383.13945 318.323 
+L 434.601 318.323 
+L 434.601 290.723 
+L 383.13945 290.723 
+z
+" style="fill: #fef8dd; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_87">
+     <path d="M 434.601 318.323 
+L 475.77024 318.323 
+L 475.77024 290.723 
+L 434.601 290.723 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_56">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="455.18562" y="308.03325" transform="rotate(-0 455.18562 308.03325)">42%</text>
+    </g>
+    <g id="patch_88">
+     <path d="M 475.77024 318.323 
+L 516.93948 318.323 
+L 516.93948 290.723 
+L 475.77024 290.723 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_57">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="496.35486" y="308.03325" transform="rotate(-0 496.35486 308.03325)">61%</text>
+    </g>
+    <g id="patch_89">
+     <path d="M 516.93948 318.323 
+L 558.10872 318.323 
+L 558.10872 290.723 
+L 516.93948 290.723 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_58">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="537.5241" y="308.03325" transform="rotate(-0 537.5241 308.03325)">44%</text>
+    </g>
+    <g id="patch_90">
+     <path d="M 558.10872 318.323 
+L 599.27796 318.323 
+L 599.27796 290.723 
+L 558.10872 290.723 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_59">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="578.69334" y="308.03325" transform="rotate(-0 578.69334 308.03325)">48%</text>
+    </g>
+    <g id="patch_91">
+     <path d="M 599.27796 318.323 
+L 640.4472 318.323 
+L 640.4472 290.723 
+L 599.27796 290.723 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_60">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="619.86258" y="308.03325" transform="rotate(-0 619.86258 308.03325)">70%</text>
+    </g>
+    <g id="patch_92">
+     <path d="M 640.4472 318.323 
+L 681.61644 318.323 
+L 681.61644 290.723 
+L 640.4472 290.723 
+z
+" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_61">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="661.03182" y="308.03325" transform="rotate(-0 661.03182 308.03325)">51%</text>
+    </g>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="203.024025" y="166.8115" transform="rotate(-0 203.024025 166.8115)">.957</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="203.024025" y="176.19425" transform="rotate(-0 203.024025 176.19425)">.956–.959</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="254.485575" y="166.8115" transform="rotate(-0 254.485575 166.8115)">.951</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="254.485575" y="176.19425" transform="rotate(-0 254.485575 176.19425)">.951–.952</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="305.947125" y="166.8115" transform="rotate(-0 305.947125 166.8115)">.944</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="305.947125" y="176.19425" transform="rotate(-0 305.947125 176.19425)">.942–.945</text>
+   </g>
+   <g id="text_68">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="357.408675" y="166.8115" transform="rotate(-0 357.408675 166.8115)">.908</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="357.408675" y="176.19425" transform="rotate(-0 357.408675 176.19425)">.907–.909</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="408.870225" y="166.8115" transform="rotate(-0 408.870225 166.8115)">.943</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="408.870225" y="176.19425" transform="rotate(-0 408.870225 176.19425)">.940–.945</text>
+   </g>
+   <g id="text_72">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="203.024025" y="194.4115" transform="rotate(-0 203.024025 194.4115)">81%</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="203.024025" y="203.79425" transform="rotate(-0 203.024025 203.79425)">80–82</text>
+   </g>
+   <g id="text_74">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="254.485575" y="194.4115" transform="rotate(-0 254.485575 194.4115)">80%</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="254.485575" y="203.79425" transform="rotate(-0 254.485575 203.79425)">79–81</text>
+   </g>
+   <g id="text_76">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="305.947125" y="194.4115" transform="rotate(-0 305.947125 194.4115)">81%</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="305.947125" y="203.79425" transform="rotate(-0 305.947125 203.79425)">79–82</text>
+   </g>
+   <g id="text_78">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="357.408675" y="194.4115" transform="rotate(-0 357.408675 194.4115)">81%</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="357.408675" y="203.79425" transform="rotate(-0 357.408675 203.79425)">80–82</text>
+   </g>
+   <g id="text_80">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="408.870225" y="194.4115" transform="rotate(-0 408.870225 194.4115)">81%</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="408.870225" y="203.79425" transform="rotate(-0 408.870225 203.79425)">81–82</text>
+   </g>
+   <g id="text_82">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="203.024025" y="222.0115" transform="rotate(-0 203.024025 222.0115)">33%</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="203.024025" y="231.39425" transform="rotate(-0 203.024025 231.39425)">32–34</text>
+   </g>
+   <g id="text_84">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="254.485575" y="222.0115" transform="rotate(-0 254.485575 222.0115)">33%</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="254.485575" y="231.39425" transform="rotate(-0 254.485575 231.39425)">32–34</text>
+   </g>
+   <g id="text_86">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="305.947125" y="222.0115" transform="rotate(-0 305.947125 222.0115)">35%</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="305.947125" y="231.39425" transform="rotate(-0 305.947125 231.39425)">32–39</text>
+   </g>
+   <g id="text_88">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="357.408675" y="222.0115" transform="rotate(-0 357.408675 222.0115)">37%</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="357.408675" y="231.39425" transform="rotate(-0 357.408675 231.39425)">35–38</text>
+   </g>
+   <g id="text_90">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="408.870225" y="222.0115" transform="rotate(-0 408.870225 222.0115)">31%</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="408.870225" y="231.39425" transform="rotate(-0 408.870225 231.39425)">28–33</text>
+   </g>
+   <g id="text_92">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="203.024025" y="249.6115" transform="rotate(-0 203.024025 249.6115)">42%</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="203.024025" y="258.99425" transform="rotate(-0 203.024025 258.99425)">41–43</text>
+   </g>
+   <g id="text_94">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="254.485575" y="249.6115" transform="rotate(-0 254.485575 249.6115)">43%</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="254.485575" y="258.99425" transform="rotate(-0 254.485575 258.99425)">42–44</text>
+   </g>
+   <g id="text_96">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="305.947125" y="249.6115" transform="rotate(-0 305.947125 249.6115)">44%</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="305.947125" y="258.99425" transform="rotate(-0 305.947125 258.99425)">43–45</text>
+   </g>
+   <g id="text_98">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="357.408675" y="249.6115" transform="rotate(-0 357.408675 249.6115)">46%</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="357.408675" y="258.99425" transform="rotate(-0 357.408675 258.99425)">45–47</text>
+   </g>
+   <g id="text_100">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="408.870225" y="249.6115" transform="rotate(-0 408.870225 249.6115)">43%</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="408.870225" y="258.99425" transform="rotate(-0 408.870225 258.99425)">42–44</text>
+   </g>
+   <g id="text_102">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="203.024025" y="277.2115" transform="rotate(-0 203.024025 277.2115)">66%</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="203.024025" y="286.59425" transform="rotate(-0 203.024025 286.59425)">65–67</text>
+   </g>
+   <g id="text_104">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="254.485575" y="277.2115" transform="rotate(-0 254.485575 277.2115)">66%</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="254.485575" y="286.59425" transform="rotate(-0 254.485575 286.59425)">65–67</text>
+   </g>
+   <g id="text_106">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="305.947125" y="277.2115" transform="rotate(-0 305.947125 277.2115)">67%</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="305.947125" y="286.59425" transform="rotate(-0 305.947125 286.59425)">65–67</text>
+   </g>
+   <g id="text_108">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="357.408675" y="277.2115" transform="rotate(-0 357.408675 277.2115)">68%</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="357.408675" y="286.59425" transform="rotate(-0 357.408675 286.59425)">67–69</text>
+   </g>
+   <g id="text_110">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="408.870225" y="277.2115" transform="rotate(-0 408.870225 277.2115)">67%</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="408.870225" y="286.59425" transform="rotate(-0 408.870225 286.59425)">65–68</text>
+   </g>
+   <g id="text_112">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="203.024025" y="304.8115" transform="rotate(-0 203.024025 304.8115)">53%</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="203.024025" y="314.19425" transform="rotate(-0 203.024025 314.19425)">52–54</text>
+   </g>
+   <g id="text_114">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="254.485575" y="304.8115" transform="rotate(-0 254.485575 304.8115)">50%</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="254.485575" y="314.19425" transform="rotate(-0 254.485575 314.19425)">49–51</text>
+   </g>
+   <g id="text_116">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="305.947125" y="304.8115" transform="rotate(-0 305.947125 304.8115)">51%</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="305.947125" y="314.19425" transform="rotate(-0 305.947125 314.19425)">49–53</text>
+   </g>
+   <g id="text_118">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="357.408675" y="304.8115" transform="rotate(-0 357.408675 304.8115)">52%</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="357.408675" y="314.19425" transform="rotate(-0 357.408675 314.19425)">50–54</text>
+   </g>
+   <g id="text_120">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #222222" x="408.870225" y="304.8115" transform="rotate(-0 408.870225 304.8115)">51%</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 7.5px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="408.870225" y="314.19425" transform="rotate(-0 408.870225 314.19425)">50–53</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 9px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b6b6b" transform="translate(43.49322 44.52488)">Seedling models: 124M parameters (mamba 125M; moe 326M, 124M active per token), 20B tokens of FineWeb and FineWeb-Edu (50/50), same data and order.</text>
+    <text style="font-size: 9px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b6b6b" transform="translate(43.49322 55.26188)">Each Seedling cell is the mean of four starting-weight seeds (1974, 2012, 2015, 2026), with the range below. All tests 0-shot. First 500 items of LAMBADA,</text>
+    <text style="font-size: 9px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; fill: #6b6b6b" transform="translate(43.49322 65.99888)">HellaSwag (ActivityNet only), PIQA and ARC-Easy; 50 pairs per BLiMP subtest. – = no defined guessing rate.</text>
+   </g>
+   <g id="text_123">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Helvetica Neue', 'Helvetica', 'Arial', 'DejaVu Sans'; text-anchor: start" x="43.49322" y="23.475" transform="rotate(-0 43.49322 23.475)">The Seedling suite and six open models (124M–410M parameters)</text>
+   </g>
+  </g>
+ </g>
+</svg>
