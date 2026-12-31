@@ -24,7 +24,7 @@ from tqdm import tqdm
 from config import DataConfig
 
 EOT = "<|endoftext|>"   # appended to every document so the model learns where one ends
-PARQUET = "datasets/Skylion007/openwebtext@refs%2Fconvert%2Fparquet/plain_text/train/{:04d}.parquet"
+PARQUET = "datasets/Skylion007/openwebtext@433fe0f44ed7894fea29c08b3202aa348ccc6369/plain_text/train/{:04d}.parquet"  # Parquet copy pinned to one commit, so the tokenizer rebuilds exactly
 N_SHARDS = 80
 
 
